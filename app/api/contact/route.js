@@ -354,6 +354,7 @@ export async function POST(request) {
       sector: sanitize(payload.sector),
       message: String(payload.message ?? ''),
       pageUrl: request.headers.get('referer'),
+      source: payload?.source,
       consents: [{ label: 'KVKK', value: payload.consent === true || payload.consent === 'true' }],
     });
     const subject = markSubject(baseSubject, duplicate.suspicious);

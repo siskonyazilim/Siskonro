@@ -10,6 +10,7 @@ import { useLanguage } from '../_context/LanguageContext';
 import { usePageLocale } from '../lib/i18n/usePageLocale';
 import { isHrTopic, needsCompany, needsSector } from '../../lib/contactTopics';
 import { trackLead } from '../../lib/analytics';
+import { getLeadSource } from '../../lib/leadSource';
 import { toRequestTypeKey } from '../../lib/contactRequestTypes';
 import trLocale from '../../messages/contactPage/tr.json';
 import enLocale from '../../messages/contactPage/en.json';
@@ -498,7 +499,7 @@ export default function ContactPageClient({ data }) {
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-csrf-token': csrfToken },
-        body: JSON.stringify({ ...formData, locale, formTicket, turnstileToken: turnstileToken || undefined }),
+        body: JSON.stringify({ ...formData, locale, formTicket, turnstileToken: turnstileToken || undefined, source: getLeadSource() }),
       });
       if (!response.ok) {
         const payload = await response.json().catch(() => ({}));

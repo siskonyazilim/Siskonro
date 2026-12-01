@@ -7,6 +7,7 @@ import FooterServer from './components/FooterServer';
 import Interactions from './components/Interactions';
 import SearchModal from './components/SearchModalLazy';
 import ClientMetadataSync from './components/ClientMetadataSync';
+import LeadSourceCapture from './components/LeadSourceCapture';
 import { LanguageProvider } from './_context/LanguageContext';
 import JsonLd from './components/JsonLd';
 import { detectLocale, toInternalPath } from './lib/i18n/routes';
@@ -72,6 +73,7 @@ export default async function RootLayout({ children }) {
   return (
     <html lang={htmlLang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="antialiased min-h-screen flex flex-col" suppressHydrationWarning>
+        <LeadSourceCapture />
         {/* Google Consent Mode v2: onay verilene kadar analitik/reklam depolaması kapalı.
             CerezGo onayı alınca GTM'e günceller. GTM ve CerezGo'dan ÖNCE çalışmalı. */}
         <Script id="google-consent-mode" strategy="beforeInteractive">
