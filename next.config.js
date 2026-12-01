@@ -7,7 +7,7 @@ const CONTENT_SECURITY_POLICY = [
   "form-action 'self'",
   "frame-ancestors 'none'",
   "object-src 'none'",
-  `script-src 'self' 'unsafe-inline' ${IS_DEV ? "'unsafe-eval'" : ''} https://www.google.com https://www.gstatic.com https://cdn.cerezgo.com https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com`,
+  `script-src 'self' 'unsafe-inline' ${IS_DEV ? "'unsafe-eval'" : ''} https://www.google.com https://www.gstatic.com https://cdn.cerezgo.com https://cdn.leadinfo.net https://*.lfeeder.com https://*.leadfeeder.com https://challenges.cloudflare.com https://static.cloudflareinsights.com https://www.googletagmanager.com`,
   "style-src 'self' 'unsafe-inline' https:",
   "img-src 'self' data: blob: https:",
   "media-src 'self' data: blob: https:",
