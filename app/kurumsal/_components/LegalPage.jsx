@@ -66,7 +66,6 @@ export default async function LegalPage({ endpoint, messages, searchParams }) {
     <div className="bg-white min-h-screen">
       <PageHero
         title={d.title}
-        subtitle={d.subtitle}
         breadcrumbs={[
           fallback.home,
           fallback.legal,
@@ -74,16 +73,12 @@ export default async function LegalPage({ endpoint, messages, searchParams }) {
         ]}
       />
 
-      <section className="py-14 md:py-20 px-4 md:px-6 bg-slate-50">
+      {/* Metin kutu/gölge olmadan düz beyaz zeminde durur (belge görünümü); iç boşluk metin genişliğini korur */}
+      <section className="py-10 md:py-16 px-4 md:px-6 bg-white">
         <div className="container-wide">
-          <article className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_20px_50px_rgba(2,6,23,0.08)]">
-            <header className="border-b border-slate-200 bg-gradient-to-r from-slate-50 to-white px-5 py-4 md:px-8 md:py-5">
-              <p className="text-[11px] md:text-xs font-black uppercase tracking-[0.14em] text-sky-700">
-                {d.official}
-              </p>
-            </header>
+          <article>
             <div
-              className="px-5 py-6 md:px-10 md:py-10 text-slate-700 leading-relaxed text-[15px] md:text-[16px] legal-html"
+              className="px-1 md:px-10 text-slate-700 legal-html"
               dangerouslySetInnerHTML={{ __html: html }}
             />
           </article>
