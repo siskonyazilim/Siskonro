@@ -2,6 +2,7 @@ import './globals.css';
 import { headers } from 'next/headers';
 import PropTypes from 'prop-types';
 import Script from 'next/script';
+import FontPreload from './components/FontPreload';
 import HeaderServer from './components/HeaderServer';
 import FooterServer from './components/FooterServer';
 import Interactions from './components/Interactions';
@@ -73,6 +74,7 @@ export default async function RootLayout({ children }) {
   return (
     <html lang={htmlLang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="antialiased min-h-screen flex flex-col" suppressHydrationWarning>
+        <FontPreload />
         <LeadSourceCapture />
         {/* Google Consent Mode v2: onay verilene kadar analitik/reklam depolaması kapalı.
             CerezGo onayı alınca GTM'e günceller. GTM ve CerezGo'dan ÖNCE çalışmalı. */}
