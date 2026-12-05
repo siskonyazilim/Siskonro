@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import PropTypes from 'prop-types';
+import imageDimensions from '../../data/image-dimensions.json';
 
 function safeDecode(value) {
   try {
@@ -34,6 +35,22 @@ function normalizeLocalImageSrc(value) {
   } catch {
     return value;
   }
+}
+
+// Çoğu sayfada width/height tahminle (ör. 1920x1080) yazılıyor; görselin gerçek oranı farklıysa tarayıcı
+// yanlış yükseklikte yer ayırıyor ve görsel yüklenince sayfa kayıyordu. Görsel tabloda varsa genişlik
+// korunur, yükseklik gerçek orana göre hesaplanır. Yüklendikten sonraki görünüm değişmez.
+// Tablo: node scripts/generate-image-dimensions.mjs
+function resolveReservedHeight(normalizedSrc, width, height) {
+  if (!width || !height || typeof normalizedSrc !== 'string' || !normalizedSrc.startsWith('/')) {
+    return height;
+  }
+  const key = safeDecode(normalizedSrc.split(/[?#]/)[0]).replace(/^\//, '').normalize('NFC');
+  const real = imageDimensions[key];
+  if (!real) {
+    return height;
+  }
+  return Math.max(1, Math.round((width * real[1]) / real[0]));
 }
 
 export default function SmartImage({
@@ -149,6 +166,7 @@ export default function SmartImage({
   // next/image her zaman width/height veya fill gerektirir.
   // Boyut verilmemiş görsel (harici veya yerel) → native <img> kullan, crash önle. → native <img> kullan, crash önle.
   const hasDimensions = fill || (width && height);
+  const reservedHeight = fill ? height : resolveReservedHeight(normalizedSrc, width, height);
   if (!hasDimensions) {
     return (
       <img
@@ -169,7 +187,7 @@ export default function SmartImage({
       alt={alt}
       fill={fill}
       width={width}
-      height={height}
+      height={reservedHeight}
       className={`img-dimmed ${className || ''}`}
       style={style}
       sizes={resolvedSizes}

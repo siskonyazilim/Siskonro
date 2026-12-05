@@ -8,7 +8,7 @@
 
 /* ── HERO ───────────────────────────────────────────────────── */
 .career-hero {
-  --font-career-hero: 'Archivo Hero', 'Lufga', sans-serif;
+  --font-career-hero: 'Archivo Hero', 'Archivo Hero Fallback', 'Lufga', sans-serif;
   position: relative;
   overflow: hidden;        /* bu kalmalı — hero dışına taşmayı garanti eder */
   background-color: #0A192F;
@@ -341,10 +341,10 @@
 .career-final-cta-section h2,
 .career-final-cta-section p,
 .career-final-cta-section a {
-  font-family: 'Archivo Hero', 'Lufga', sans-serif;
+  font-family: 'Archivo Hero', 'Archivo Hero Fallback', 'Lufga', sans-serif;
 }
 
 .career-process-section span,
 .career-intern-section span {
-  font-family: 'Archivo Hero', 'Lufga', sans-serif;
+  font-family: 'Archivo Hero', 'Archivo Hero Fallback', 'Lufga', sans-serif;
 }

@@ -8,8 +8,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["'Lufga'", "'Belfast Grotesk'", "sans-serif"],
-        archivo: ["'Archivo'", "'Archivo Hero'", "'Lufga'", "sans-serif"],
+        sans: ["'Lufga'", "'Lufga Fallback'", "'Belfast Grotesk'", "sans-serif"],
+        archivo: ["'Archivo'", "'Archivo Hero'", "'Archivo Fallback'", "'Lufga'", "sans-serif"],
       },
 
       colors: {

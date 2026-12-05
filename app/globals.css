@@ -89,6 +89,224 @@
 }
 
 
+/* ── Ölçüsü eşitlenmiş yedek yazı tipleri ──
+   Asıl yazı tipi gelene kadar (önbelleksiz açılış / Ctrl+F5) metin sistemdeki Arial ile çizilir. Arial'in genişliği
+   farklı olduğu için satırlar başka yerden kırılıyor, asıl yazı tipi gelince metin yeniden dizilip sayfayı kaydırıyordu.
+   Aşağıdaki yüzler Arial'i asıl yazı tipinin genişliğine ve satır yüksekliğine ölçekler; geçiş yer değiştirmeden olur.
+   Oranlar tarayıcıda ölçüldü (aynı metnin asıl yazı tipi / Arial genişliği). Kalın ağırlıklar Arial Bold'dan
+   türetilir (düz Arial kalın metnin genişliğini tutmaz). Paragraflar Archivo'yu %104 genişlikte (font-stretch)
+   kullandığı için Archivo yedeğinin %104 için ayrı yüzleri vardır. Yazı tipi dosyası veya genişlik ayarı değişirse
+   oranlar yeniden ölçülmelidir. */
+@font-face {
+  font-family: 'Belfast Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 400;
+  size-adjust: 110.2%;
+  ascent-override: 108%;
+  descent-override: 27.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Belfast Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 500;
+  size-adjust: 112.8%;
+  ascent-override: 105.5%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Belfast Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600;
+  size-adjust: 105.8%;
+  ascent-override: 112%;
+  descent-override: 32.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Belfast Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 700 900;
+  size-adjust: 108.2%;
+  ascent-override: 109.5%;
+  descent-override: 31.4%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Lufga Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 500;
+  size-adjust: 108.4%;
+  ascent-override: 89.5%;
+  descent-override: 30.4%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Lufga Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600 900;
+  size-adjust: 99.3%;
+  ascent-override: 97.7%;
+  descent-override: 33.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 400;
+  size-adjust: 102.8%;
+  ascent-override: 88.5%;
+  descent-override: 21.4%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 500;
+  size-adjust: 105%;
+  ascent-override: 86.7%;
+  descent-override: 21%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600;
+  size-adjust: 98.5%;
+  ascent-override: 92.4%;
+  descent-override: 22.3%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 700 900;
+  size-adjust: 102.2%;
+  ascent-override: 89%;
+  descent-override: 21.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 400;
+  font-stretch: 104% 125%;
+  size-adjust: 106.8%;
+  ascent-override: 85.2%;
+  descent-override: 20.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 500;
+  font-stretch: 104% 125%;
+  size-adjust: 109.2%;
+  ascent-override: 83.3%;
+  descent-override: 20.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600;
+  font-stretch: 104% 125%;
+  size-adjust: 102.9%;
+  ascent-override: 88.4%;
+  descent-override: 21.4%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 700 900;
+  font-stretch: 104% 125%;
+  size-adjust: 106.5%;
+  ascent-override: 85.4%;
+  descent-override: 20.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 500;
+  size-adjust: 98.85%;
+  ascent-override: 89%;
+  descent-override: 21.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600 900;
+  size-adjust: 98.2%;
+  ascent-override: 89.6%;
+  descent-override: 21.4%;
+  line-gap-override: 0%;
+}
+
+/* Arge ve Kariyer hero başlıkları Archivo Hero'yu %112 genişlikte kullanır */
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 100 400;
+  font-stretch: 105% 125%;
+  size-adjust: 111.1%;
+  ascent-override: 79.2%;
+  descent-override: 18.9%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica Neue'), local('Helvetica'), local('Roboto');
+  font-weight: 500;
+  font-stretch: 105% 125%;
+  size-adjust: 113.6%;
+  ascent-override: 77.4%;
+  descent-override: 18.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 600;
+  font-stretch: 105% 125%;
+  size-adjust: 107.2%;
+  ascent-override: 82%;
+  descent-override: 19.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Archivo Hero Fallback';
+  src: local('Arial Bold'), local('Arial-BoldMT'), local('Helvetica Neue Bold'), local('Helvetica-Bold'), local('Roboto Bold'), local('Arial');
+  font-weight: 700 900;
+  font-stretch: 105% 125%;
+  size-adjust: 110.4%;
+  ascent-override: 79.7%;
+  descent-override: 19%;
+  line-gap-override: 0%;
+}
+
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -155,10 +373,10 @@
   --ui-card-pad-y-md: 1rem;
 
   /* Heading system (Belfast Grotesk-first) */
-  --font-heading-primary: "Belfast Grotesk", "BelfastGrotesk", sans-serif;
-  --font-body-primary: "Lufga", "Lufga Regular", sans-serif;
+  --font-heading-primary: "Belfast Grotesk", "BelfastGrotesk", "Belfast Fallback", sans-serif;
+  --font-body-primary: "Lufga", "Lufga Regular", "Lufga Fallback", sans-serif;
   /* Açıklama / alt başlık metinleri (Archivo) */
-  --font-desc-primary: "Archivo", "Archivo Hero", "Lufga", sans-serif;
+  --font-desc-primary: "Archivo", "Archivo Hero", "Archivo Fallback", "Lufga", sans-serif;
 
   /* Lufga text system */
   --text-lg-size: 1.125rem;  /* 18px */
@@ -2249,12 +2467,12 @@ select.form-input:hover,
 
 /* ── Arge hero font denemesi: Archivo, yarı geniş (yalnızca /arge sayfasında) ── */
 .arge-page .page-hero-section h1 {
-  font-family: 'Archivo Hero', 'Lufga', sans-serif;
+  font-family: 'Archivo Hero', 'Archivo Hero Fallback', 'Lufga', sans-serif;
   font-stretch: 112%;
 }
 
 .arge-page .page-hero-section .hero-crumb {
-  font-family: 'Archivo Hero', 'Lufga', sans-serif;
+  font-family: 'Archivo Hero', 'Archivo Hero Fallback', 'Lufga', sans-serif;
 }
 
 /* ── Sitenin Tamamı: Açıklama ve Hero Subtitle Alanlarında Archivo ── */
@@ -2284,12 +2502,27 @@ footer a[href^="tel:"] {
   font-stretch: 104%; /* bir tık daha geniş */
 }
 
-/* Hero alt başlığı: Arge'deki gibi alternatif "g" (ss02) */
+/* Hero alt başlığı: Arge'deki gibi alternatif "g" (Archivo'nun ss02 seti).
+   font-feature-settings ile yazılırsa yedek yazı tipine de uygulanır: Arial'in ss02 seti metni %37 genişletir,
+   Archivo gelene kadar alt başlık fazladan satıra taşar ve gelince sayfa kayar. @font-feature-values ile set
+   yalnızca Archivo ailelerine tanımlanır; yedek yazı tipi etkilenmez. */
+@font-feature-values "Archivo" {
+  @styleset {
+    alt-g: 2;
+  }
+}
+
+@font-feature-values "Archivo Hero" {
+  @styleset {
+    alt-g: 2;
+  }
+}
+
 .page-hero-section .hero-subtitle,
 .hero-subtitle,
 .page-subtitle,
 .career-hero__subtitle {
-  font-feature-settings: "ss02";
+  font-variant-alternates: styleset(alt-g);
 }
 
 /* Masaüstünde sayfa içeriği header logosu ve hero ile aynı sol/sağ hizada başlasın.
