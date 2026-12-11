@@ -52,7 +52,7 @@ export default function AboutPageClient({ data }) {
     : [
       { code: 'ISO/IEC 27001:2022', label: pt('isoLabel'), image: null },
       { code: 'ISO/IEC 27701:2019', label: pt('isoLabel'), image: null },
-      { code: 'ISO 9001:2015', label: pt('isoLabel'), image: null },
+      { code: 'ISO/IEC 9001:2015', label: pt('isoLabel'), image: null },
       { code: 'ISO/IEC 42001:2023', label: pt('isoLabel'), image: null },
     ];
 
