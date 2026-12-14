@@ -105,7 +105,7 @@
       ]
     },
     {
-      "sub": "OPC UA Tool Management",
+      "sub": "OPC UA Tobacco Machine Communication",
       "desc": "Real-world OPC UA TMC implementation experience tailored for tobacco industry operations.",
       "icon": "/assets/strapi/opctmc_9311b1be59.svg",
       "link": "https://www.onsuite.ro/en/modules/tmc",
@@ -298,7 +298,7 @@
   ],
   "productBadge": "Product",
   "productDetailDesc": "OnSuite is an industrial software family with 12 modules. Each module can be deployed independently or as a fully integrated suite, on-premise or in the cloud. React + C# API + MS SQL architecture is designed with a stored procedure focused approach and fully automated SQL testing with tSQLt. Open protocol support includes OPC UA, PackML, ISA-88, MTConnect, REST, and MQTT.",
-  "productImageAlt": "OnSuite Smart Manufacturing Suite - Integrated Production Management Platform",
+  "productImageAlt": "OnSuite - Smart Manufacturing Platform",
   "viewAllModules": "View All Modules",
   "showLessModules": "Show Less",
   "moduleOverviewLabel": "Module Overview",
