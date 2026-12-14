@@ -41,8 +41,8 @@ const ONSUITE_MODULES = [
 // ── Şirket bilgileri (kaynak: messages/contactPage/*.json + layout'taki mevcut şema) ──
 const ORG = {
   name: 'Siskon România',
-  legalName: 'Siskon Software and Automation SRL',
-  alternateName: ['Siskon Software and Automation', 'Siskon Automation and Software Inc.'],
+  legalName: 'Siskon Software & Automation S.R.L.',
+  alternateName: ['Siskon Software & Automation'],
   parentName: 'Siskon Yazılım ve Otomasyon',
   foundingDate: '1997',
   telephone: '+90-232-245-00-76',
@@ -60,7 +60,7 @@ const ORG = {
   logoPath: '/assets/new/common/siskon-logo.svg',
   offices: [
     {
-      name: 'Siskon Software and Automation SRL',
+      name: 'Siskon Software & Automation S.R.L.',
       mapsUrl: 'https://www.google.com/maps/place/?q=place_id:0x40b35b910e74964b:0xac8086acca35f96a',
       address: {
         streetAddress: 'Str. Turnului Nr. 25, Clădirea M.U.M. Scara 3, Etajul 2, Biroul 5',

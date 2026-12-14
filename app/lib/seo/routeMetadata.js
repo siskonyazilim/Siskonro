@@ -519,7 +519,13 @@ export const ROUTE_META = {
 export const ROUTE_PATHS = Object.keys(ROUTE_META);
 
 // Canlı siskon.ro sitesinin kullandığı marka adı ve anahtar kelimeler
-export const SITE_BRAND = 'Siskon Automation and Software Inc.';
+export const SITE_BRAND = 'Siskon Software & Automation';
+// Ana sayfa başlığında dile göre marka adı: TR sayfalar «Siskon Yazılım & Otomasyon», EN/RO «Siskon Software & Automation»
+const SITE_BRAND_BY_LOCALE = {
+  tr: 'Siskon Yazılım & Otomasyon',
+  en: 'Siskon Software & Automation',
+  ro: 'Siskon Software & Automation',
+};
 const HOME_TAGLINE = {
   ro: 'Automatizare industrială, Colectarea datelor, Industria 4.0',
   en: 'Industrial Automation, Data Collection, Industry 4.0',
@@ -539,7 +545,7 @@ function normalizePath(pathname) {
 
 function normalizeTitle(title, locale, isHome = false, maxLength = 70) {
   // Ana sayfa: canlı siskon.ro başlığı ("Marka - anahtar konular"); kesilmez
-  if (isHome) return `${SITE_BRAND} - ${HOME_TAGLINE[locale] || HOME_TAGLINE.ro}`;
+  if (isHome) return `${SITE_BRAND_BY_LOCALE[locale] || SITE_BRAND} - ${HOME_TAGLINE[locale] || HOME_TAGLINE.ro}`;
 
   const clean = String(title || '').replaceAll(/\s+/g, ' ').trim();
   const pageLabel = clean.split('|').map((part) => part.trim()).find((part) => part.length > 0) || SITE_BRAND;
