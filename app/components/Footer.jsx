@@ -229,7 +229,7 @@ export default function Footer({ data, allLocaleData }) { // NOSONAR
 
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-300 text-sm font-semibold">
           <div className="space-y-2 text-center md:text-left">
-            <p className="text-slate-300">© {new Date().getFullYear()} Siskon Endüstriyel Otomasyon Sistemleri San. ve Tic. A.Ş. {t('allRights')}</p>
+            <p className="text-slate-300">© {new Date().getFullYear()} Siskon Software & Automation S.R.L. {t('allRights')}</p>
           </div>
           <p className="uppercase tracking-wide font-black text-slate-300 text-xs">{slogan}</p>
         </div>
