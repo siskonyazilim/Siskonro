@@ -64,9 +64,8 @@ const ORG = {
       name: 'Siskon Software & Automation S.R.L.',
       mapsUrl: 'https://www.google.com/maps/place/?q=place_id:0x40b35b910e74964b:0xac8086acca35f96a',
       address: {
-        streetAddress: 'Str. Turnului Nr. 25, Clădirea M.U.M. Scara 3, Etajul 2, Biroul 5',
+        streetAddress: 'Strada Brândușelor nr. 74, etajul 2, ap. 18 și ap. 19',
         addressLocality: 'Brașov',
-        postalCode: '500152',
         addressCountry: 'RO',
       },
     },
