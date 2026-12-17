@@ -34,6 +34,14 @@
   "frameworkTitle": "Viziunea, misiunea și valorile noastre",
   "isoSectionTitle": "Certificatele noastre ISO",
   "isoLabel": "Certificat sistem de management",
+
+  "isoLabel27001": "Sistem de management al securității informației",
+
+  "isoLabel27701": "Sistem de management al informațiilor de confidențialitate",
+
+  "isoLabel9001": "Sistem de management al calității",
+
+  "isoLabel42001": "Sistem de management al inteligenței artificiale",
   "isoLogoAlt": "Logo ISO",
   "ctaSectionTitle": "Să avansăm împreună viziunea dvs. corporativă",
   "ctaSectionDesc": "Contactați-ne pentru informații detaliate despre cultura noastră corporativă, abordarea de inginerie și modelul de lucru.",

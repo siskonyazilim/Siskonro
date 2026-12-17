@@ -34,6 +34,14 @@
   "frameworkTitle": "Vizyon, Misyon ve Değerlerimiz",
   "isoSectionTitle": "ISO Belgelerimiz",
   "isoLabel": "Yönetim Sistem Sertifikası",
+
+  "isoLabel27001": "Bilgi Güvenliği Yönetim Sistemi",
+
+  "isoLabel27701": "Gizlilik Bilgi Yönetim Sistemi",
+
+  "isoLabel9001": "Kalite Yönetim Sistemi",
+
+  "isoLabel42001": "Yapay Zeka Yönetim Sistemi",
   "isoLogoAlt": "ISO logosu",
   "ctaSectionTitle": "Kurumsal vizyonunuzu birlikte ileri taşıyalım",
   "ctaSectionDesc": "Kurum kültürümüz, mühendislik yaklaşımımız ve çalışma modelimiz hakkında detaylı bilgi için bizimle iletişime geçin.",

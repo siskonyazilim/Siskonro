@@ -34,6 +34,14 @@
   "frameworkTitle": "Our Vision, Mission and Values",
   "isoSectionTitle": "Our ISO Certificates",
   "isoLabel": "Management System Certificate",
+
+  "isoLabel27001": "Information Security Management System",
+
+  "isoLabel27701": "Privacy Information Management System",
+
+  "isoLabel9001": "Quality Management System",
+
+  "isoLabel42001": "Artificial Intelligence Management System",
   "isoLogoAlt": "ISO logo",
   "ctaSectionTitle": "Let's advance your corporate vision together",
   "ctaSectionDesc": "Contact us for detailed information about our corporate culture, engineering approach and working model.",

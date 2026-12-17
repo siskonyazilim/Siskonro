@@ -50,10 +50,10 @@ export default function AboutPageClient({ data }) {
   const isoCertificates = s.isoCertificates?.length
     ? s.isoCertificates
     : [
-      { code: 'ISO/IEC 27001:2022', label: pt('isoLabel'), image: null },
-      { code: 'ISO/IEC 27701:2019', label: pt('isoLabel'), image: null },
-      { code: 'ISO/IEC 9001:2015', label: pt('isoLabel'), image: null },
-      { code: 'ISO/IEC 42001:2023', label: pt('isoLabel'), image: null },
+      { code: 'ISO/IEC 27001:2022', label: pt('isoLabel27001'), image: null },
+      { code: 'ISO/IEC 27701:2019', label: pt('isoLabel27701'), image: null },
+      { code: 'ISO/IEC 9001:2015', label: pt('isoLabel9001'), image: null },
+      { code: 'ISO/IEC 42001:2023', label: pt('isoLabel42001'), image: null },
     ];
 
   const ctaSectionTitle = s.ctaSectionTitle || pt('ctaSectionTitle');
