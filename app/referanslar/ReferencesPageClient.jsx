@@ -6,6 +6,7 @@ import PropTypes from 'prop-types';
 import PageHero from '../components/PageHero';
 import SmartImage from '../components/SmartImage';
 import { useLanguage } from '../_context/LanguageContext';
+import ReferenceTabs from './ReferenceTabs';
 
 /* ── Yardımcı fonksiyonlar ─────────────────────────────────────────────────── */
 
@@ -248,7 +249,10 @@ export default function ReferencesPageClient({ pageData, groupedData, locale, st
         breadcrumbs={heroBreadcrumbs}
       />
 
-      <section className="py-20 md:py-32 px-6">
+      {/* Referanslar / Referans Projeleri sekmeleri */}
+      <ReferenceTabs active="references" />
+
+      <section className="pt-10 pb-20 md:pt-16 md:pb-32 px-6">
         <div className="container-wide mx-auto">
 
           {/* Kategori filtreleri */}

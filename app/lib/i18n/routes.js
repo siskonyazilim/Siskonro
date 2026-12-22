@@ -1,3 +1,5 @@
+import REFERENCE_PROJECTS from '../../../messages/referencesPage/projects.json';
+
 const EN_TO_TR_ROUTES = {
   '/': '/',
   '/services': '/hizmetler',
@@ -42,6 +44,17 @@ const EN_TO_TR_ROUTES = {
   '/about/kvkk': '/kurumsal/kvkk',
   '/about/cookie-policy': '/kurumsal/cerez-politikasi',
 };
+
+// Referans projeleri: liste sayfası + messages/referencesPage/projects.json içindeki her proje (dil başına kısa ad).
+// next.config.js rewrites içindeki /en/references/projects ve /referinte/proiecte kurallarıyla eşleşir.
+const EN_PROJECT_ROUTES = { '/references/projects': '/referanslar/projeler' };
+const RO_PROJECT_ROUTES = { '/referinte/proiecte': '/referanslar/projeler' };
+for (const project of REFERENCE_PROJECTS.projects) {
+  const trPath = `/referanslar/projeler/${project.slugs.tr}`;
+  EN_PROJECT_ROUTES[`/references/projects/${project.slugs.en}`] = trPath;
+  RO_PROJECT_ROUTES[`/referinte/proiecte/${project.slugs.ro}`] = trPath;
+}
+Object.assign(EN_TO_TR_ROUTES, EN_PROJECT_ROUTES);
 
 // İlk eşleşme kazanır: sondaki "/sektorler/..." takma adları gerçek yerel yolların üzerine yazmasın.
 const TR_TO_EN_ROUTES = Object.entries(EN_TO_TR_ROUTES).reduce((acc, [enPath, trPath]) => {
@@ -93,6 +106,8 @@ const RO_TO_TR_ROUTES = {
   '/compania/gdpr': '/kurumsal/kvkk',
   '/compania/politica-de-cookie-uri': '/kurumsal/cerez-politikasi',
 };
+
+Object.assign(RO_TO_TR_ROUTES, RO_PROJECT_ROUTES);
 
 // İlk eşleşme kazanır: sondaki "/sektorler/..." takma adları gerçek yerel yolların üzerine yazmasın.
 const TR_TO_RO_ROUTES = Object.entries(RO_TO_TR_ROUTES).reduce((acc, [roPath, trPath]) => {

@@ -9,6 +9,7 @@
  * ─ Statik sayfa kataloğu (SERVICE_CATALOG + sabit sayfalar)
  *     ● 10 hizmet sayfası (TR/EN/RO isimleriyle)
  *     ● Kurumsal, OnSuite, Ar-Ge, İletişim vb.
+ *     ● Referans projeleri (messages/referencesPage/projects.json; başlık, özet, teknoloji, sonuçlar)
  * ─ Strapi search-config (varsa — opsiyonel)
  *     ● Özel ek kayıtlar
  *
@@ -19,6 +20,10 @@
 import { strapiGet } from '@/lib/strapi/client';
 import { getAllBlogPostsFromStrapi } from '@/lib/strapi/services/blog';
 import { getClientIp, isRateLimited, safeLocale } from '@/lib/security/http';
+import { REFERENCE_PROJECTS, SECTOR_LABEL_KEYS, getProjectContent, getProjectPath } from '../../referanslar/projeler/projectData';
+import referencesTr from '../../../messages/referencesPage/tr.json';
+import referencesEn from '../../../messages/referencesPage/en.json';
+import referencesRo from '../../../messages/referencesPage/ro.json';
 import { isExternalUrl, onsuiteModuleUrl, onsuiteUrl } from '../../lib/onsuite/links';
 import onsuiteTr from '../../../messages/onSuitePage/tr.json';
 import onsuiteEn from '../../../messages/onSuitePage/en.json';
@@ -86,6 +91,7 @@ const STATIC_PAGES = {
     { title: 'Ar-Ge', desc: 'Siskon inovasyon merkezi, patent çalışmaları, AR-GE projeleri, yazılım mühendisliği araştırmaları.', href: '/arge', category: 'page' },
     { title: 'İş Birlikleri', desc: 'SICK, Cognex, Microsoft, GE Vernova, Siemens gibi global teknoloji liderleriyle stratejik ortaklıklar.', href: '/is-birlikleri', category: 'page' },
     { title: 'Referanslar', desc: 'Otomotiv, beyaz eşya, gıda, ilaç, enerji sektörlerinden müşteri referansları ve başarı hikayeleri.', href: '/referanslar', category: 'page' },
+    { title: 'Referans Projelerimiz', desc: 'Otomotiv, beyaz eşya, tütün, gıda ve diğer sektörlerde hayata geçirdiğimiz izlenebilirlik, otomasyon ve görüntü işleme projeleri.', href: '/referanslar/projeler', category: 'page' },
     { title: 'Bizi Tanıyın', desc: 'Siskon kurumsal yapı, vizyon, misyon, kuruluş hikayesi ve mühendislik yaklaşımı.', href: '/kurumsal/bizi-taniyin', category: 'corporate' },
     { title: 'Kariyer', desc: 'Açık pozisyonlar, başvuru süreci, Siskon\'da çalışma kültürü ve yan haklar.', href: '/kurumsal/kariyer', category: 'corporate' },
     { title: 'Sürdürülebilirlik', desc: 'Çevresel sürdürülebilirlik, yeşil üretim, karbon ayak izi azaltma, orman projeleri.', href: '/kurumsal/surdurulebilirlik', category: 'corporate' },
@@ -109,6 +115,7 @@ const STATIC_PAGES = {
     { title: 'R&D', desc: 'Siskon innovation center, patents, R&D projects, software engineering research.', href: '/arge', category: 'page' },
     { title: 'Partnerships', desc: 'Strategic partnerships with SICK, Cognex, Microsoft, GE Vernova, Siemens and other global technology leaders.', href: '/is-birlikleri', category: 'page' },
     { title: 'References', desc: 'Customer references and success stories from automotive, white goods, food, pharma and energy sectors.', href: '/referanslar', category: 'page' },
+    { title: 'Reference Projects', desc: 'Traceability, automation and machine vision projects delivered in automotive, home appliances, tobacco, food and other sectors.', href: '/referanslar/projeler', category: 'page' },
     { title: 'About Us', desc: 'Siskon corporate profile, vision, mission, founding story and engineering approach.', href: '/kurumsal/bizi-taniyin', category: 'corporate' },
     { title: 'Careers', desc: 'Open roles, application process, work culture and benefits at Siskon.', href: '/kurumsal/kariyer', category: 'corporate' },
     { title: 'Sustainability', desc: 'Environmental sustainability, green manufacturing, carbon footprint reduction, forest projects.', href: '/kurumsal/surdurulebilirlik', category: 'corporate' },
@@ -131,6 +138,7 @@ const STATIC_PAGES = {
     { title: 'Cercetare & Dezvoltare', desc: 'Centrul de inovare Siskon, brevete, proiecte C&D, cercetare software.', href: '/arge', category: 'page' },
     { title: 'Parteneriate', desc: 'Parteneriate strategice cu SICK, Cognex, Microsoft, GE Vernova, Siemens și alți lideri.', href: '/is-birlikleri', category: 'page' },
     { title: 'Referințe', desc: 'Referințe clienți și povești de succes din sectoarele auto, electrocasnice, alimentar, farma.', href: '/referanslar', category: 'page' },
+    { title: 'Proiecte de referință', desc: 'Proiecte de trasabilitate, automatizare și viziune artificială realizate în industria auto, electrocasnice, tutun, alimentară și alte sectoare.', href: '/referanslar/projeler', category: 'page' },
     { title: 'Despre Noi', desc: 'Profil corporativ Siskon, viziune, misiune, povestea fondării și abordarea de inginerie.', href: '/kurumsal/bizi-taniyin', category: 'corporate' },
     { title: 'Cariere', desc: 'Posturi deschise, proces de aplicare, cultura muncii și beneficii la Siskon.', href: '/kurumsal/kariyer', category: 'corporate' },
     { title: 'Sustenabilitate', desc: 'Sustenabilitate de mediu, producție verde, reducerea amprentei de carbon.', href: '/kurumsal/surdurulebilirlik', category: 'corporate' },
@@ -200,6 +208,39 @@ const SERVICES = [
   { href: '/hizmetler/velotic',               names: { tr: 'Velotic', en: 'Velotic', ro: 'Velotic' } },
   { href: '/hizmetler/egitim-danismanlik',        names: { tr: 'Eğitim ve Danışmanlık', en: 'Training & Consulting', ro: 'Formare și Consultanță' } },
 ];
+
+// ── Referans projeleri (messages/referencesPage/projects.json) ──────────────
+// Her proje kendi dilindeki başlık, özet, ihtiyaç, çözüm, teknoloji ve sonuç metinleriyle aranır.
+const REFERENCE_MESSAGES = { tr: referencesTr, en: referencesEn, ro: referencesRo };
+
+function getReferenceProjectEntries(locale) {
+  const labels = REFERENCE_MESSAGES[locale] ?? REFERENCE_MESSAGES.tr;
+  return REFERENCE_PROJECTS.map((project) => {
+    const content = getProjectContent(project, locale);
+    // 'referencesPage.categoryTobacco' → labels.categoryTobacco
+    const sector = labels[String(SECTOR_LABEL_KEYS[project.sector] ?? '').split('.').pop()] ?? '';
+    const flow = (content.flow?.steps ?? []).map((step) => `${step.title} ${step.sub ?? ''}`);
+    return {
+      title: content.title,
+      desc: content.heroSubtitle || content.summary || '',
+      href: getProjectPath(project),
+      sector,
+      // Başlık ve açıklamada geçmeyen ama aranabilir olması gereken metinler
+      tags: [
+        sector,
+        content.summary,
+        ...(content.need ?? []),
+        ...(content.solution ?? []),
+        ...(content.tech ?? []),
+        content.techNote,
+        ...(content.integrations ?? []),
+        ...(content.criteria ?? []),
+        ...(content.results ?? []),
+        ...flow,
+      ].filter(Boolean).join(' '),
+    };
+  });
+}
 
 // ── Kategori renk/badge map ────────────────────────────────────────────────
 const CATEGORY_META = {
@@ -380,6 +421,24 @@ export async function GET(request) {
         meta:        '',
         external:    isExternalUrl(page.href),
         score:       score({ title: page.title, description: page.desc, tags: page.category }, q),
+        source:      'static',
+      });
+    }
+  }
+
+  // ── 5b. Referans projeleri (yerel içerik; Strapi'ye istek atılmaz) ────────
+  for (const project of getReferenceProjectEntries(l)) {
+    const haystack = `${project.title} ${project.desc} ${project.tags}`;
+    if (matches(haystack, q)) {
+      results.push({
+        title:       project.title,
+        description: project.desc,
+        href:        project.href,
+        category:    'reference',
+        badge:       CATEGORY_BADGES[l]?.reference ?? CATEGORY_META.reference.badge,
+        color:       CATEGORY_META.reference.color,
+        meta:        project.sector,
+        score:       score({ title: project.title, description: project.desc, tags: project.tags }, q),
         source:      'static',
       });
     }

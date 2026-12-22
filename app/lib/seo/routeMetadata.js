@@ -1,4 +1,5 @@
 import { detectLocale, toInternalPath, toLocalizedPath } from '../i18n/routes';
+import REFERENCE_PROJECTS from '../../../messages/referencesPage/projects.json';
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (process.env.NODE_ENV === 'production' ? 'https://www.siskon.ro' : 'http://localhost:3000');
 
@@ -515,6 +516,51 @@ export const ROUTE_META = {
     },
   },
 };
+
+// Referans projeleri: liste sayfası + her proje detayı (içerik messages/referencesPage/projects.json).
+ROUTE_META['/referanslar/projeler'] = {
+  ro: {
+    title: 'Proiecte de referință',
+    description: 'Explorați pe sectoare proiectele de trasabilitate, automatizare și software pe care le-am realizat în industria auto, electrocasnice și alte industrii.',
+  },
+  en: {
+    title: 'Reference Projects',
+    description: 'Explore by sector the traceability, automation and software projects we have delivered in automotive, home appliances and other industries.',
+  },
+  tr: {
+    title: 'Referans Projelerimiz',
+    description: 'Otomotiv, beyaz eşya ve diğer sektörlerde hayata geçirdiğimiz izlenebilirlik, otomasyon ve yazılım projelerini sektör bazında inceleyin.',
+  },
+};
+// Marka ekiyle ("| Siskon România") 70 karakteri aşan proje adları normalizeTitle'da kelime ortasında
+// kesilmesin diye bu projelerde kısa, tam cümlelik sayfa başlığı kullanılır (etiket en çok 53 karakter).
+const REFERENCE_SEO_TITLES = {
+  'otomotiv-kaplama-hatti': {
+    tr: 'Kaplama Hattında Bara/Batch İzlenebilirlik',
+    en: 'Rack/Batch Traceability on a Coating Line',
+    ro: 'Trasabilitate pe rastel/lot pe linia de acoperire',
+  },
+  'beyaz-esya-ayristirma': {
+    tr: 'Beyaz Eşya Hattında Kara Liste Engelleme',
+    en: 'Home Appliance Line Blacklist Blocking',
+    ro: 'Blocare automată a produselor din lista neagră',
+  },
+  'elektronik-ocak-hatlari-test-veri-toplama-ve-izlenebilirlik': {
+    ro: 'Date de test și trasabilitate pe liniile de plite',
+  },
+  'tutun-otomatik-sevkiyat-barkod-dogrulama-sistemi': {
+    ro: 'Verificare automată a codurilor de bare la expediere',
+  },
+  'otomotiv-lazer-markalama-tezgahi-ve-izlenebilirlik-entegrasyonu': {
+    tr: 'Lazer Markalama Tezgahı ve İzlenebilirlik',
+  },
+};
+for (const project of REFERENCE_PROJECTS.projects) {
+  const seoTitles = REFERENCE_SEO_TITLES[project.id] || {};
+  ROUTE_META[`/referanslar/projeler/${project.slugs.tr}`] = Object.fromEntries(
+    ['ro', 'en', 'tr'].map((l) => [l, { title: seoTitles[l] || project[l].title, description: project[l].summary }])
+  );
+}
 
 export const ROUTE_PATHS = Object.keys(ROUTE_META);
 
