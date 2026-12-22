@@ -7,17 +7,21 @@
  *
  * Kural: Yalnızca sitede görünen / kayıtlı gerçek bilgiler kullanılır
  * (iletişim sayfası, mesaj dosyaları, ROUTE_META). Uydurma alan eklenmez.
- * FAQPage yalnızca /onsuite için ve yalnızca işaretleme olarak üretilir (onsuiteFaq.js);
- * arayüzde görünür SSS yoktur.
+ * FAQPage iki yerde üretilir: /onsuite için yalnızca işaretleme olarak (onsuiteFaq.js;
+ * arayüzde görünür SSS yoktur) ve referans proje detay sayfalarında, sayfada görünen
+ * SSS ile aynı metinden (projects.json).
  */
 
 import { ROUTE_META, getMetadataForPathname } from './routeMetadata';
 import { ONSUITE_FAQ } from './onsuiteFaq';
 import { onsuiteUrl } from '../onsuite/links';
 import { detectLocale, toInternalPath, toLocalizedPath } from '../i18n/routes';
+import REFERENCE_PROJECTS from '../../../messages/referencesPage/projects.json';
 
 const LOCALE_TAG = { ro: 'ro-RO', en: 'en-US', tr: 'tr-TR' };
 const HOME_LABEL = { tr: 'Ana Sayfa', en: 'Home', ro: 'Acasă' };
+
+const REFERENCE_PROJECT_PREFIX = '/referanslar/projeler/';
 
 // Arama sonuçları gibi indekslenmemesi gereken sayfalar için sayfa düğümü üretilmez.
 const NO_PAGE_NODE = new Set(['/search']);
@@ -370,6 +374,28 @@ export function buildPageNodes({ pathname, siteUrl }) {
   // Sektör detay sayfaları: sayfanın konusu
   if (internalPath.startsWith('/sektorler/')) {
     webPage.about = { '@type': 'Thing', name };
+  }
+
+  // Referans proje detay sayfaları → FAQPage (sayfada görünen SSS ile aynı metin)
+  if (internalPath.startsWith(REFERENCE_PROJECT_PREFIX)) {
+    const slug = internalPath.slice(REFERENCE_PROJECT_PREFIX.length);
+    const project = REFERENCE_PROJECTS.projects.find((item) => item.slugs.tr === slug);
+    const faq = (project?.[locale]?.faq ?? []).filter((item) => item?.q && item?.a);
+
+    if (faq.length) {
+      nodes.push({
+        '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
+        url: pageUrl,
+        inLanguage: LOCALE_TAG[locale],
+        isPartOf: { '@id': webPage['@id'] },
+        mainEntity: faq.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      });
+    }
   }
 
   return nodes;

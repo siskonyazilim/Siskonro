@@ -72,7 +72,7 @@
           },
           {
             "title": "Yanlış Eşleşme Nasıl Engellendi",
-            "text": "Barkod okuyucular ürünü ve barayı okutur, C# SCADA ürün–bara–batch eşleştirmesini ve koşul kontrolünü yapar. Ürün grubu, min/max limitler ve reçete merkezden yönetildiği için yükleme yalnızca izin verilen ürün grubunda ve limitler içinde yapılabilir. PLC sonucu OK ise ürün prosese devam eder, NOK ise tamire yönlendirilir."
+            "text": "Barkod okuyucular ürünü ve barayı okur, C# SCADA ürün–bara–batch eşleştirmesini ve koşul kontrolünü yapar. Ürün grubu, min/max limitler ve reçete merkezden yönetildiği için yükleme yalnızca izin verilen ürün grubunda ve limitler içinde yapılabilir. PLC sonucu OK ise ürün prosese devam eder, NOK ise tamire yönlendirilir."
           }
         ],
         "tech": [
@@ -509,7 +509,7 @@
         "details": [
           {
             "title": "Challenge on the Line",
-            "text": "At the sorting point, products had to be recognised correctly and blacklisted products separated. Manual checks carried a risk of error. Allowing incorrect products to continue in the process also created quality and traceability risks."
+            "text": "At the sorting point, products had to be recognized correctly and blacklisted products separated. Manual checks carried a risk of error. Allowing incorrect products to continue in the process also created quality and traceability risks."
           },
           {
             "title": "How Mismatches Were Prevented",
@@ -617,7 +617,7 @@
         "details": [
           {
             "title": "Provocarea de pe linie",
-            "text": "În punctul de sortare, trebuia recunoscut corect produsul și separate produsele de pe lista neagră. Verificarea manuală prezenta risc de eroare. Permiterea continuării în proces a produselor greșite crea, de asemenea, riscuri de calitate și trasabilitate."
+            "text": "În punctul de sortare, trebuia recunoscut corect produsul și trebuiau separate produsele de pe lista neagră. Verificarea manuală prezenta risc de eroare. Permiterea continuării în proces a produselor greșite crea, de asemenea, riscuri de calitate și trasabilitate."
           },
           {
             "title": "Cum a fost prevenită potrivirea greșită",
@@ -1429,7 +1429,7 @@
       },
       "en": {
         "title": "Bracket Traceability",
-        "heroSubtitle": "The correct matching of glass and bracket components and its verification automatically verified, achieving full product-level traceability.",
+        "heroSubtitle": "The correct matching of glass and bracket components is automatically verified, achieving full product-level traceability.",
         "summary": "At a home appliance manufacturer's oven plant, brackets mounted on the oven glass are tracked by basket ID. The project was carried out to ensure the traceability of the glass–bracket–product component relationship.",
         "info": [
           {
@@ -1549,7 +1549,7 @@
       },
       "ro": {
         "title": "Trasabilitate suporturi",
-        "heroSubtitle": "Potrivirea corectă a componentelor din sticlă și a suporturilor și verificarea acesteia verificată automat, asigurând trasabilitate completă la nivel de produs.",
+        "heroSubtitle": "Potrivirea corectă a componentelor din sticlă cu suporturile este verificată automat, asigurând trasabilitate completă la nivel de produs.",
         "summary": "La fabrica de cuptoare a unui producător de electrocasnice, suporturile montate pe sticla cuptorului sunt urmărite după ID-ul coșului. Proiectul a fost realizat pentru a asigura trasabilitatea relației de componente sticlă–suport–produs.",
         "info": [
           {
@@ -1788,7 +1788,7 @@
       },
       "en": {
         "title": "Glass Shelf Tracking",
-        "heroSubtitle": "The correct matching of glass shelves matching with the correct product automatically verified, achieving full product-level traceability.",
+        "heroSubtitle": "The matching of glass shelves with the correct product is automatically verified, achieving full product-level traceability.",
         "summary": "At a home appliance manufacturer's refrigerator plant, the glass shelves mounted on products were tracked by lot information. The project was carried out to ensure the traceability of the glass shelf–product component relationship.",
         "info": [
           {
@@ -1898,7 +1898,7 @@
       },
       "ro": {
         "title": "Urmărire rafturi de sticlă",
-        "heroSubtitle": "Potrivirea corectă a rafturilor de sticlă potrivirea cu produsul corect verificată automat, asigurând trasabilitate completă la nivel de produs.",
+        "heroSubtitle": "Potrivirea rafturilor de sticlă cu produsul corect este verificată automat, asigurând trasabilitate completă la nivel de produs.",
         "summary": "La fabrica de frigidere a unui producător de electrocasnice, rafturile de sticlă montate pe produse au fost urmărite după informația de lot. Proiectul a fost realizat pentru a asigura trasabilitatea relației de componente raft de sticlă–produs.",
         "info": [
           {
@@ -2127,7 +2127,7 @@
       },
       "en": {
         "title": "Oven Door Traceability",
-        "heroSubtitle": "The correct matching of oven doors matching with the correct product automatically verified, achieving full product-level traceability.",
+        "heroSubtitle": "The matching of oven doors with the correct product is automatically verified, achieving full product-level traceability.",
         "summary": "At a home appliance manufacturer's oven plant, the oven doors mounted on products were tracked by lot information obtained from door carts. The project was carried out to ensure the traceability of the door–product component relationship.",
         "info": [
           {
@@ -2237,7 +2237,7 @@
       },
       "ro": {
         "title": "Trasabilitate uși de cuptor",
-        "heroSubtitle": "Potrivirea corectă a ușilor de cuptor potrivirea cu produsul corect verificată automat, asigurând trasabilitate completă la nivel de produs.",
+        "heroSubtitle": "Potrivirea ușilor de cuptor cu produsul corect este verificată automat, asigurând trasabilitate completă la nivel de produs.",
         "summary": "La fabrica de cuptoare a unui producător de electrocasnice, ușile de cuptor montate pe produse au fost urmărite după informațiile de lot obținute din cărucioarele de uși. Proiectul a fost realizat pentru a asigura trasabilitatea relației de componente ușă–produs.",
         "info": [
           {
@@ -2822,7 +2822,7 @@
               "sub": "List check"
             },
             {
-              "title": "On the list present?",
+              "title": "On the list?",
               "variant": "decision",
               "branch": {
                 "label": "No",
@@ -2908,7 +2908,7 @@
           },
           {
             "label": "Recunoaștere dintr-o singură citire",
-            "value": "32 coduri"
+            "value": "32 de coduri"
           },
           {
             "label": "Integrare ERP intern",
@@ -2931,7 +2931,7 @@
               "sub": "Verificare listă"
             },
             {
-              "title": "Pe listă prezent?",
+              "title": "Este pe listă?",
               "variant": "decision",
               "branch": {
                 "label": "Nu",
@@ -3135,7 +3135,7 @@
       },
       "en": {
         "title": "Laser Marking",
-        "heroSubtitle": "Unique per product laser marking and camera verification achieved end-to-end traceability; approval data was transferred to Oracle.",
+        "heroSubtitle": "Unique laser marking of each product and camera verification achieved end-to-end traceability; approval data was transferred to Oracle.",
         "summary": "Carried out at a plant producing for the automotive supply industry, the project aimed to ensure the unique laser marking of every product produced and its traceability.",
         "info": [
           {
@@ -3257,7 +3257,7 @@
       },
       "ro": {
         "title": "Marcare laser",
-        "heroSubtitle": "Unic per produs marcarea laser și verificarea prin cameră au asigurat trasabilitate cap la cap; datele de aprobare au fost transferate în Oracle.",
+        "heroSubtitle": "Marcarea laser unică a fiecărui produs și verificarea prin cameră au asigurat trasabilitate cap la cap; datele de aprobare au fost transferate în Oracle.",
         "summary": "Realizat într-o fabrică ce produce pentru industria furnizoare auto, proiectul a vizat asigurarea marcării laser unice a fiecărui produs fabricat și a trasabilității acestuia.",
         "info": [
           {
@@ -4271,7 +4271,7 @@
       },
       "ro": {
         "title": "Trasabilitate stații de test",
-        "heroSubtitle": "De scurgere electrică și de gaz datele de test sunt colectate automat și potrivite cu numărul de serie al produsului; introducerea manuală în Excel a fost eliminată.",
+        "heroSubtitle": "Datele testelor de scurgere electrică și de gaz sunt colectate automat și potrivite cu numărul de serie al produsului; introducerea manuală în Excel a fost eliminată.",
         "summary": "La fabrica de aparate de gătit a unui producător de electrocasnice, datele de test au fost colectate automat și potrivite cu produsul. Proiectul a vizat gestionarea datelor de test în mod digital și trasabil.",
         "info": [
           {
@@ -5016,9 +5016,9 @@
         "ro": "auto-integrare-rfid-datamatrix-asamblare-sine"
       },
       "tr": {
-        "title": "Ray Montaj RFID-Datamatrix Entegrasyonu",
-        "heroSubtitle": "RFID seri no Datamatrix'e dönüştürülür; RFID–Datamatrix eşleşmesi doğrulanır — uygun ürünler tek seri numarasında izlenir, uygunsuzlar ayrılır.",
-        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında, ray montaj hattında RFID ve Datamatrix izleme yöntemleri tek yapıda birleştirildi. Böylece ürün, tüm operasyonlar boyunca kesintisiz izlenebilir kılındı.",
+        "title": "Ray Montaj RFID-DataMatrix Entegrasyonu",
+        "heroSubtitle": "RFID seri no DataMatrix'e dönüştürülür; RFID–DataMatrix eşleşmesi doğrulanır — uygun ürünler tek seri numarasında izlenir, uygunsuzlar ayrılır.",
+        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında, ray montaj hattında RFID ve DataMatrix izleme yöntemleri tek yapıda birleştirildi. Böylece ürün, tüm operasyonlar boyunca kesintisiz izlenebilir kılındı.",
         "info": [
           {
             "label": "Proje yılı",
@@ -5044,7 +5044,7 @@
               "sub": "Seri no"
             },
             {
-              "title": "Datamatrix Dönüşüm",
+              "title": "DataMatrix Dönüşüm",
               "sub": "Lazer yazıcı",
               "variant": "main"
             },
@@ -5067,23 +5067,23 @@
               "sub": "Entegrasyon"
             }
           ],
-          "band": "OnSuite Trace — RFID ve Datamatrix'i tek seri numarasında birleştiren kesintisiz izleme",
-          "caption": "Markalama istasyonunda RFID seri no Datamatrix'e dönüştürülür; RFID–Datamatrix eşleşmesi kontrol edilir — OK ise tek seri numarasında izleme sürer, NOK ise ürün ayrılır."
+          "band": "OnSuite Trace — RFID ve DataMatrix'i tek seri numarasında birleştiren kesintisiz izleme",
+          "caption": "Markalama istasyonunda RFID seri no DataMatrix'e dönüştürülür; RFID–DataMatrix eşleşmesi kontrol edilir — OK ise tek seri numarasında izleme sürer, NOK ise ürün ayrılır."
         },
         "need": [
-          "Operasyonların bir kısmı RFID, bir kısmı Datamatrix üzerinden yürüyordu; iki yöntemin bağımsız kalması ürünün tüm operasyonlar boyunca kesintisiz izlenmesini zorlaştırıyor ve izlenebilirlik boşluğu riski oluşturuyordu."
+          "Operasyonların bir kısmı RFID, bir kısmı DataMatrix üzerinden yürüyordu; iki yöntemin bağımsız kalması ürünün tüm operasyonlar boyunca kesintisiz izlenmesini zorlaştırıyor ve izlenebilirlik boşluğu riski oluşturuyordu."
         ],
         "solution": [
-          "Markalama istasyonunda RFID etiketindeki seri numarası Datamatrix koduna dönüştürüldü ve RFID–Datamatrix eşleşmesi kontrol edildi. Eşleşme uygunsa ürün tek seri numarası temelinde kesintisiz izlendi; eşleşme sağlanmayan ürünler ayrıldı."
+          "Markalama istasyonunda RFID etiketindeki seri numarası DataMatrix koduna dönüştürüldü ve RFID–DataMatrix eşleşmesi kontrol edildi. Eşleşme uygunsa ürün tek seri numarası temelinde kesintisiz izlendi; eşleşme sağlanmayan ürünler ayrıldı."
         ],
         "details": [
           {
             "title": "Hattaki Zorluk",
-            "text": "Ray montaj hattında operasyonların bir kısmı RFID, bir kısmı Datamatrix üzerinden yürüyordu. İki yöntemin birbirinden bağımsız kalması ürünün tüm operasyonlar boyunca kesintisiz izlenmesini zorlaştırıyor ve izlenebilirlik boşluğu riski oluşturuyordu."
+            "text": "Ray montaj hattında operasyonların bir kısmı RFID, bir kısmı DataMatrix üzerinden yürüyordu. İki yöntemin birbirinden bağımsız kalması ürünün tüm operasyonlar boyunca kesintisiz izlenmesini zorlaştırıyor ve izlenebilirlik boşluğu riski oluşturuyordu."
           },
           {
             "title": "İzlenebilirlik Boşluğu Nasıl Kapatıldı",
-            "text": "Markalama istasyonunda RFID etiketindeki seri numarası okunur ve lazer yazıcıyla Datamatrix koduna dönüştürülür. Ardından RFID–Datamatrix eşleşmesi kontrol edilir: sonuç OK ise ürün tek seri numarası temelinde kesintisiz izlenir, NOK ise ürün ayrılır. RFID ve Datamatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir."
+            "text": "Markalama istasyonunda RFID etiketindeki seri numarası okunur ve lazer yazıcıyla DataMatrix koduna dönüştürülür. Ardından RFID–DataMatrix eşleşmesi kontrol edilir: sonuç OK ise ürün tek seri numarası temelinde kesintisiz izlenir, NOK ise ürün ayrılır. RFID ve DataMatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir."
           }
         ],
         "tech": [
@@ -5093,12 +5093,12 @@
           "PLC",
           "OnSuite Trace"
         ],
-        "techNote": "RFID ve Datamatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir.",
+        "techNote": "RFID ve DataMatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir.",
         "integrations": [
-          "Sistem Oracle ile entegre çalışır; RFID ve Datamatrix operasyonlarından gelen izlenebilirlik verileri seri numarası temelinde Oracle ile paylaşılır."
+          "Sistem Oracle ile entegre çalışır; RFID ve DataMatrix operasyonlarından gelen izlenebilirlik verileri seri numarası temelinde Oracle ile paylaşılır."
         ],
         "results": [
-          "RFID ve Datamatrix operasyonları tek seri numarasında birleştirildi",
+          "RFID ve DataMatrix operasyonları tek seri numarasında birleştirildi",
           "Ürün markalamadan itibaren tüm operasyonlar boyunca kesintisiz izlenir",
           "İki izleme yöntemi arasındaki kopukluk giderildi",
           "Uçtan uca izlenebilirlik ve süreç bütünlüğü sağlandı"
@@ -5106,15 +5106,15 @@
         "faq": [
           {
             "q": "Sistem mevcut ERP'ye bağlanır mı?",
-            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; RFID ve Datamatrix operasyonlarından gelen izlenebilirlik verileri seri numarası temelinde Oracle ile paylaşılır."
+            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; RFID ve DataMatrix operasyonlarından gelen izlenebilirlik verileri seri numarası temelinde Oracle ile paylaşılır."
           },
           {
-            "q": "RFID ve Datamatrix aynı hatta birlikte kullanılabilir mi?",
-            "a": "Evet. Bu projede RFID etiketindeki seri numarası Datamatrix koduna dönüştürüldü ve iki izleme yöntemi tek seri numarasında birleştirildi."
+            "q": "RFID ve DataMatrix aynı hatta birlikte kullanılabilir mi?",
+            "a": "Evet. Bu projede RFID etiketindeki seri numarası DataMatrix koduna dönüştürüldü ve iki izleme yöntemi tek seri numarasında birleştirildi."
           },
           {
             "q": "Eşleşme sağlanmayan ürüne ne oluyor?",
-            "a": "RFID–Datamatrix eşleşmesi NOK ise ürün ayrılır; OK ise tek seri numarasında izleme sürer."
+            "a": "RFID–DataMatrix eşleşmesi NOK ise ürün ayrılır; OK ise tek seri numarasında izleme sürer."
           },
           {
             "q": "İzlenebilirlik hangi seviyede sağlanıyor?",
@@ -5122,14 +5122,14 @@
           },
           {
             "q": "Hangi teknoloji kullanıldı?",
-            "a": "RFID okuyucular, lazer yazıcı, kod okuyucular, PLC ve OnSuite Trace kullanıldı; RFID ve Datamatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir."
+            "a": "RFID okuyucular, lazer yazıcı, kod okuyucular, PLC ve OnSuite Trace kullanıldı; RFID ve DataMatrix okumaları PLC üzerinden tek izlenebilirlik akışında birleştirilir."
           }
         ]
       },
       "en": {
-        "title": "Rail Assembly RFID-Datamatrix Integration",
-        "heroSubtitle": "The RFID serial number is converted to Datamatrix; the RFID–Datamatrix match is verified — compliant products are tracked under a single serial number, non-compliant ones are separated.",
-        "summary": "At an automotive supplier's plant, on the rail assembly line the RFID and Datamatrix tracking methods were unified into a single structure. Thus the product was made traceable uninterruptedly across all operations.",
+        "title": "Rail Assembly RFID-DataMatrix Integration",
+        "heroSubtitle": "The RFID serial number is converted to DataMatrix; the RFID–DataMatrix match is verified — compliant products are tracked under a single serial number, non-compliant ones are separated.",
+        "summary": "At an automotive supplier's plant, on the rail assembly line the RFID and DataMatrix tracking methods were unified into a single structure. Thus the product was made traceable uninterruptedly across all operations.",
         "info": [
           {
             "label": "Project year",
@@ -5155,7 +5155,7 @@
               "sub": "Serial no"
             },
             {
-              "title": "Datamatrix Conversion",
+              "title": "DataMatrix Conversion",
               "sub": "Laser printer",
               "variant": "main"
             },
@@ -5178,23 +5178,23 @@
               "sub": "Integration"
             }
           ],
-          "band": "OnSuite Trace — uninterrupted tracking unifying RFID and Datamatrix under a single serial number",
-          "caption": "At the marking station the RFID serial number is converted to Datamatrix; the RFID–Datamatrix match is checked — if OK, tracking continues under a single serial number, if NOK the product is separated."
+          "band": "OnSuite Trace — uninterrupted tracking unifying RFID and DataMatrix under a single serial number",
+          "caption": "At the marking station the RFID serial number is converted to DataMatrix; the RFID–DataMatrix match is checked — if OK, tracking continues under a single serial number, if NOK the product is separated."
         },
         "need": [
-          "Some operations ran on RFID and some on Datamatrix; keeping the two methods independent made uninterrupted tracking of the product across all operations difficult and created a traceability-gap risk."
+          "Some operations ran on RFID and some on DataMatrix; keeping the two methods independent made uninterrupted tracking of the product across all operations difficult and created a traceability-gap risk."
         ],
         "solution": [
-          "At the marking station the serial number on the RFID tag was converted to a Datamatrix code and the RFID–Datamatrix match was checked. If the match was valid, the product was tracked uninterruptedly on a single-serial-number basis; products that did not match were separated."
+          "At the marking station the serial number on the RFID tag was converted to a DataMatrix code and the RFID–DataMatrix match was checked. If the match was valid, the product was tracked uninterruptedly on a single-serial-number basis; products that did not match were separated."
         ],
         "details": [
           {
             "title": "Challenge on the Line",
-            "text": "On the rail assembly line, some operations ran on RFID and some on Datamatrix. Keeping the two methods independent made uninterrupted tracking of the product across all operations difficult and created a traceability-gap risk."
+            "text": "On the rail assembly line, some operations ran on RFID and some on DataMatrix. Keeping the two methods independent made uninterrupted tracking of the product across all operations difficult and created a traceability-gap risk."
           },
           {
             "title": "How the Traceability Gap Was Closed",
-            "text": "At the marking station the serial number on the RFID tag is read and converted to a Datamatrix code by the laser printer. The RFID–Datamatrix match is then checked: if OK, the product is tracked uninterruptedly on a single-serial-number basis; if NOK, the product is separated. RFID and Datamatrix reads are unified into a single traceability flow via the PLC."
+            "text": "At the marking station the serial number on the RFID tag is read and converted to a DataMatrix code by the laser printer. The RFID–DataMatrix match is then checked: if OK, the product is tracked uninterruptedly on a single-serial-number basis; if NOK, the product is separated. RFID and DataMatrix reads are unified into a single traceability flow via the PLC."
           }
         ],
         "tech": [
@@ -5204,12 +5204,12 @@
           "PLC",
           "OnSuite Trace"
         ],
-        "techNote": "RFID and Datamatrix reads are unified into a single traceability flow via the PLC.",
+        "techNote": "RFID and DataMatrix reads are unified into a single traceability flow via the PLC.",
         "integrations": [
-          "The system integrates with Oracle; traceability data from RFID and Datamatrix operations is shared with Oracle on a serial-number basis."
+          "The system integrates with Oracle; traceability data from RFID and DataMatrix operations is shared with Oracle on a serial-number basis."
         ],
         "results": [
-          "RFID and Datamatrix operations were unified under a single serial number",
+          "RFID and DataMatrix operations were unified under a single serial number",
           "The product is tracked uninterruptedly across all operations from marking onward",
           "The disconnect between the two tracking methods was resolved",
           "End-to-end traceability and process integrity were achieved"
@@ -5217,15 +5217,15 @@
         "faq": [
           {
             "q": "Does the system connect to an existing ERP?",
-            "a": "Yes. In this project the system integrates with Oracle; traceability data from RFID and Datamatrix operations is shared with Oracle on a serial-number basis."
+            "a": "Yes. In this project the system integrates with Oracle; traceability data from RFID and DataMatrix operations is shared with Oracle on a serial-number basis."
           },
           {
-            "q": "Can RFID and Datamatrix be used together on the same line?",
-            "a": "Yes. In this project the serial number on the RFID tag was converted to a Datamatrix code and the two tracking methods were unified under a single serial number."
+            "q": "Can RFID and DataMatrix be used together on the same line?",
+            "a": "Yes. In this project the serial number on the RFID tag was converted to a DataMatrix code and the two tracking methods were unified under a single serial number."
           },
           {
             "q": "What happens to a product that does not match?",
-            "a": "If the RFID–Datamatrix match is NOK, the product is separated; if OK, tracking continues under a single serial number."
+            "a": "If the RFID–DataMatrix match is NOK, the product is separated; if OK, tracking continues under a single serial number."
           },
           {
             "q": "At what level is traceability provided?",
@@ -5233,14 +5233,14 @@
           },
           {
             "q": "Which technology was used?",
-            "a": "RFID readers, a laser printer, code readers, a PLC and OnSuite Trace were used; RFID and Datamatrix reads are unified into a single traceability flow via the PLC."
+            "a": "RFID readers, a laser printer, code readers, a PLC and OnSuite Trace were used; RFID and DataMatrix reads are unified into a single traceability flow via the PLC."
           }
         ]
       },
       "ro": {
-        "title": "Integrare RFID-Datamatrix asamblare șine",
-        "heroSubtitle": "Numărul de serie RFID este convertit în Datamatrix; potrivirea RFID–Datamatrix este verificată — produsele conforme sunt urmărite sub un singur număr de serie, cele neconforme sunt separate.",
-        "summary": "La fabrica unui furnizor din industria auto, pe linia de asamblare a șinelor metodele de urmărire RFID și Datamatrix au fost unificate într-o singură structură. Astfel, produsul a fost făcut trasabil neîntrerupt în toate operațiunile.",
+        "title": "Integrare RFID-DataMatrix asamblare șine",
+        "heroSubtitle": "Numărul de serie RFID este convertit în DataMatrix; potrivirea RFID–DataMatrix este verificată — produsele conforme sunt urmărite sub un singur număr de serie, cele neconforme sunt separate.",
+        "summary": "La fabrica unui furnizor din industria auto, pe linia de asamblare a șinelor metodele de urmărire RFID și DataMatrix au fost unificate într-o singură structură. Astfel, produsul a fost făcut trasabil neîntrerupt în toate operațiunile.",
         "info": [
           {
             "label": "Anul proiectului",
@@ -5266,7 +5266,7 @@
               "sub": "Nr. serie"
             },
             {
-              "title": "Conversie Datamatrix",
+              "title": "Conversie DataMatrix",
               "sub": "Imprimantă laser",
               "variant": "main"
             },
@@ -5289,23 +5289,23 @@
               "sub": "Integrare"
             }
           ],
-          "band": "OnSuite Trace — urmărire neîntreruptă care unifică RFID și Datamatrix sub un singur număr de serie",
-          "caption": "La stația de marcare, numărul de serie RFID este convertit în Datamatrix; potrivirea RFID–Datamatrix este verificată — dacă este OK, urmărirea continuă sub un singur număr de serie, dacă este NOK produsul este separat."
+          "band": "OnSuite Trace — urmărire neîntreruptă care unifică RFID și DataMatrix sub un singur număr de serie",
+          "caption": "La stația de marcare, numărul de serie RFID este convertit în DataMatrix; potrivirea RFID–DataMatrix este verificată — dacă este OK, urmărirea continuă sub un singur număr de serie, dacă este NOK produsul este separat."
         },
         "need": [
-          "O parte dintre operațiuni rulau pe RFID, iar o parte pe Datamatrix; menținerea independentă a celor două metode îngreuna urmărirea neîntreruptă a produsului în toate operațiunile și crea riscul lacunelor de trasabilitate."
+          "O parte dintre operațiuni rulau pe RFID, iar o parte pe DataMatrix; menținerea independentă a celor două metode îngreuna urmărirea neîntreruptă a produsului în toate operațiunile și crea riscul lacunelor de trasabilitate."
         ],
         "solution": [
-          "La stația de marcare, numărul de serie de pe eticheta RFID a fost convertit într-un cod Datamatrix și potrivirea RFID–Datamatrix a fost verificată. Dacă potrivirea era validă, produsul era urmărit neîntrerupt pe baza unui singur număr de serie; produsele care nu se potriveau erau separate."
+          "La stația de marcare, numărul de serie de pe eticheta RFID a fost convertit într-un cod DataMatrix și potrivirea RFID–DataMatrix a fost verificată. Dacă potrivirea era validă, produsul era urmărit neîntrerupt pe baza unui singur număr de serie; produsele care nu se potriveau erau separate."
         ],
         "details": [
           {
             "title": "Provocarea de pe linie",
-            "text": "Pe linia de asamblare a șinelor, o parte dintre operațiuni rulau pe RFID, iar o parte pe Datamatrix. Menținerea independentă a celor două metode îngreuna urmărirea neîntreruptă a produsului în toate operațiunile și crea riscul lacunelor de trasabilitate."
+            "text": "Pe linia de asamblare a șinelor, o parte dintre operațiuni rulau pe RFID, iar o parte pe DataMatrix. Menținerea independentă a celor două metode îngreuna urmărirea neîntreruptă a produsului în toate operațiunile și crea riscul lacunelor de trasabilitate."
           },
           {
             "title": "Cum a fost eliminată lacuna de trasabilitate",
-            "text": "La stația de marcare, numărul de serie de pe eticheta RFID este citit și convertit într-un cod Datamatrix cu imprimanta laser. Apoi se verifică potrivirea RFID–Datamatrix: dacă este OK, produsul este urmărit neîntrerupt pe baza unui singur număr de serie; dacă este NOK, produsul este separat. Citirile RFID și Datamatrix sunt unificate într-un singur flux de trasabilitate prin PLC."
+            "text": "La stația de marcare, numărul de serie de pe eticheta RFID este citit și convertit într-un cod DataMatrix cu imprimanta laser. Apoi se verifică potrivirea RFID–DataMatrix: dacă este OK, produsul este urmărit neîntrerupt pe baza unui singur număr de serie; dacă este NOK, produsul este separat. Citirile RFID și DataMatrix sunt unificate într-un singur flux de trasabilitate prin PLC."
           }
         ],
         "tech": [
@@ -5315,12 +5315,12 @@
           "PLC",
           "OnSuite Trace"
         ],
-        "techNote": "Citirile RFID și Datamatrix sunt unificate într-un singur flux de trasabilitate prin PLC.",
+        "techNote": "Citirile RFID și DataMatrix sunt unificate într-un singur flux de trasabilitate prin PLC.",
         "integrations": [
-          "Sistemul se integrează cu Oracle; datele de trasabilitate de la operațiunile RFID și Datamatrix sunt partajate cu Oracle pe bază de număr de serie."
+          "Sistemul se integrează cu Oracle; datele de trasabilitate de la operațiunile RFID și DataMatrix sunt partajate cu Oracle pe bază de număr de serie."
         ],
         "results": [
-          "Operațiunile RFID și Datamatrix au fost unificate sub un singur număr de serie",
+          "Operațiunile RFID și DataMatrix au fost unificate sub un singur număr de serie",
           "Produsul este urmărit neîntrerupt în toate operațiunile de la marcare încolo",
           "Deconectarea dintre cele două metode de urmărire a fost eliminată",
           "S-au obținut trasabilitate cap la cap și integritatea procesului"
@@ -5328,15 +5328,15 @@
         "faq": [
           {
             "q": "Sistemul se conectează la ERP-ul existent?",
-            "a": "Da. În acest proiect sistemul se integrează cu Oracle; datele de trasabilitate de la operațiunile RFID și Datamatrix sunt partajate cu Oracle pe bază de număr de serie."
+            "a": "Da. În acest proiect sistemul se integrează cu Oracle; datele de trasabilitate de la operațiunile RFID și DataMatrix sunt partajate cu Oracle pe bază de număr de serie."
           },
           {
-            "q": "RFID și Datamatrix pot fi folosite împreună pe aceeași linie?",
-            "a": "Da. În acest proiect numărul de serie de pe eticheta RFID a fost convertit într-un cod Datamatrix, iar cele două metode de urmărire au fost unificate sub un singur număr de serie."
+            "q": "RFID și DataMatrix pot fi folosite împreună pe aceeași linie?",
+            "a": "Da. În acest proiect numărul de serie de pe eticheta RFID a fost convertit într-un cod DataMatrix, iar cele două metode de urmărire au fost unificate sub un singur număr de serie."
           },
           {
             "q": "Ce se întâmplă cu un produs care nu se potrivește?",
-            "a": "Dacă potrivirea RFID–Datamatrix este NOK, produsul este separat; dacă este OK, urmărirea continuă sub un singur număr de serie."
+            "a": "Dacă potrivirea RFID–DataMatrix este NOK, produsul este separat; dacă este OK, urmărirea continuă sub un singur număr de serie."
           },
           {
             "q": "La ce nivel este asigurată trasabilitatea?",
@@ -5344,7 +5344,7 @@
           },
           {
             "q": "Ce tehnologie a fost folosită?",
-            "a": "S-au folosit cititoare RFID, o imprimantă laser, cititoare de cod, PLC și OnSuite Trace; citirile RFID și Datamatrix sunt unificate într-un singur flux de trasabilitate prin PLC."
+            "a": "S-au folosit cititoare RFID, o imprimantă laser, cititoare de cod, PLC și OnSuite Trace; citirile RFID și DataMatrix sunt unificate într-un singur flux de trasabilitate prin PLC."
           }
         ]
       }
@@ -5680,8 +5680,8 @@
       },
       "tr": {
         "title": "Takım Ucu İzlenebilirlik",
-        "heroSubtitle": "Takım uçları Datamatrix ile tekil tanımlanır; ürün–takım eşleşmesi, takım ömrü ve bileme süreci izlenebilir hâle getirilir.",
-        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında üretimde kullanılan takım uçları Datamatrix tabanlı sistemle takip edildi. Proje, doğru ürün–takım eşleşmesi, takım ömrü ve bileme sürecini izlenebilir kıldı.",
+        "heroSubtitle": "Takım uçları DataMatrix ile tekil tanımlanır; ürün–takım eşleşmesi, takım ömrü ve bileme süreci izlenebilir hâle getirilir.",
+        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında üretimde kullanılan takım uçları DataMatrix tabanlı sistemle takip edildi. Proje, doğru ürün–takım eşleşmesi, takım ömrü ve bileme sürecini izlenebilir kıldı.",
         "info": [
           {
             "label": "Proje yılı",
@@ -5703,7 +5703,7 @@
         "flow": {
           "steps": [
             {
-              "title": "Datamatrix Takım",
+              "title": "DataMatrix Takım",
               "sub": "Tekil kimlik"
             },
             {
@@ -5731,13 +5731,13 @@
             }
           ],
           "band": "OnSuite Trace — takım ucu tekil kimliğiyle eşleşme, ömür ve bileme izlenebilirliği",
-          "caption": "Takım ucu Datamatrix ile tekil tanımlanır, üretimde okunup ürünle eşleşme kontrol edilir; uygunsa kullanılır, ömür ve bileme geçmişi izlenir."
+          "caption": "Takım ucu DataMatrix ile tekil tanımlanır, üretimde okunup ürünle eşleşme kontrol edilir; uygunsa kullanılır, ömür ve bileme geçmişi izlenir."
         },
         "need": [
           "Her ürün için doğru takım ucunun kullanıldığının güvence altına alınması gerekiyordu; manuel kontrol hata riski taşıyor, yanlış takım ucu kalite sorununa yol açabiliyordu. Ayrıca takım ömrü ve bileme süreçlerinin izlenememesi planlama ve maliyet kontrolünü zorlaştırıyordu."
         ],
         "solution": [
-          "Takım uçlarına Datamatrix markalanarak her ucu tekil tanımlandı. Üretimde takım ucu okunup ürünle eşleşme kontrol edildi; doğru üründe doğru takım kullanımı güvence altına alındı. Ömür sistemden takip edildi, bilemeye gönderilen takımların bileme süreci kaydedildi."
+          "Takım uçlarına DataMatrix markalanarak her uç tekil tanımlandı. Üretimde takım ucu okunup ürünle eşleşme kontrol edildi; doğru üründe doğru takım kullanımı güvence altına alındı. Ömür sistemden takip edildi, bilemeye gönderilen takımların bileme süreci kaydedildi."
         ],
         "details": [
           {
@@ -5746,11 +5746,11 @@
           },
           {
             "title": "Yanlış Takım Kullanımı Nasıl Engellendi",
-            "text": "Her takım ucu Datamatrix ile markalanarak tekil tanımlanır. Üretimde takım ucu okunur ve ürünle eşleşmesi kontrol edilir: eşleşme yoksa yanlış takım uyarısı verilir ve işlem durur, eşleşme varsa takım kullanılır. Takım ömrü sistemden takip edilir, bilemeye gönderilen takımların bileme süreci kaydedilir."
+            "text": "Her takım ucu DataMatrix ile markalanarak tekil tanımlanır. Üretimde takım ucu okunur ve ürünle eşleşmesi kontrol edilir: eşleşme yoksa yanlış takım uyarısı verilir ve işlem durur, eşleşme varsa takım kullanılır. Takım ömrü sistemden takip edilir, bilemeye gönderilen takımların bileme süreci kaydedilir."
           }
         ],
         "tech": [
-          "Datamatrix",
+          "DataMatrix",
           "Kod okuyucular",
           "PLC",
           "C# SCADA",
@@ -5773,7 +5773,7 @@
           },
           {
             "q": "Takım uçları nasıl tanımlanıyor?",
-            "a": "Her takım ucu Datamatrix ile markalanarak tekil tanımlanır ve üretimde kod okuyucularla okunur."
+            "a": "Her takım ucu DataMatrix ile markalanarak tekil tanımlanır ve üretimde kod okuyucularla okunur."
           },
           {
             "q": "Takım ömrü ve bileme takip edilebiliyor mu?",
@@ -5791,8 +5791,8 @@
       },
       "en": {
         "title": "Tool Tip Traceability",
-        "heroSubtitle": "Tool tips are uniquely identified with Datamatrix; the product–tool match, tool life, and sharpening process are made traceable.",
-        "summary": "At an automotive supplier's plant, the tool tips used in production were tracked with a Datamatrix-based system. The project made the correct product–tool match, tool life, and sharpening process traceable.",
+        "heroSubtitle": "Tool tips are uniquely identified with DataMatrix; the product–tool match, tool life, and sharpening process are made traceable.",
+        "summary": "At an automotive supplier's plant, the tool tips used in production were tracked with a DataMatrix-based system. The project made the correct product–tool match, tool life, and sharpening process traceable.",
         "info": [
           {
             "label": "Project year",
@@ -5814,7 +5814,7 @@
         "flow": {
           "steps": [
             {
-              "title": "Datamatrix Tool",
+              "title": "DataMatrix Tool",
               "sub": "Unique ID"
             },
             {
@@ -5842,13 +5842,13 @@
             }
           ],
           "band": "OnSuite Trace — matching, life, and sharpening traceability via the tool tip's unique ID",
-          "caption": "The tool tip is uniquely identified with Datamatrix, read during production and its match with the product checked; if valid it is used, and its life and sharpening history are tracked."
+          "caption": "The tool tip is uniquely identified with DataMatrix, read during production and its match with the product checked; if valid it is used, and its life and sharpening history are tracked."
         },
         "need": [
           "It was necessary to ensure the correct tool tip was used for each product; manual control carried the risk of error and a wrong tool tip could cause quality problems. Moreover, the inability to track tool life and sharpening processes made planning and cost control difficult."
         ],
         "solution": [
-          "Each tool tip was uniquely identified by marking it with Datamatrix. In production the tool tip was read and its match with the product checked; the use of the correct tool on the correct product was ensured. Tool life was tracked in the system, and the sharpening process of tools sent for sharpening was recorded."
+          "Each tool tip was uniquely identified by marking it with DataMatrix. In production the tool tip was read and its match with the product checked; the use of the correct tool on the correct product was ensured. Tool life was tracked in the system, and the sharpening process of tools sent for sharpening was recorded."
         ],
         "details": [
           {
@@ -5857,11 +5857,11 @@
           },
           {
             "title": "How the Use of a Wrong Tool Was Prevented",
-            "text": "Each tool tip is uniquely identified by marking it with Datamatrix. In production the tool tip is read and its match with the product is checked: if it does not match, a wrong-tool alert is raised and the operation stops; if it matches, the tool is used. Tool life is tracked in the system, and the sharpening process of tools sent for sharpening is recorded."
+            "text": "Each tool tip is uniquely identified by marking it with DataMatrix. In production the tool tip is read and its match with the product is checked: if it does not match, a wrong-tool alert is raised and the operation stops; if it matches, the tool is used. Tool life is tracked in the system, and the sharpening process of tools sent for sharpening is recorded."
           }
         ],
         "tech": [
-          "Datamatrix",
+          "DataMatrix",
           "Code readers",
           "PLC",
           "C# SCADA",
@@ -5884,7 +5884,7 @@
           },
           {
             "q": "How are tool tips identified?",
-            "a": "Each tool tip is uniquely identified by marking it with Datamatrix and is read by code readers in production."
+            "a": "Each tool tip is uniquely identified by marking it with DataMatrix and is read by code readers in production."
           },
           {
             "q": "Can tool life and sharpening be tracked?",
@@ -5902,8 +5902,8 @@
       },
       "ro": {
         "title": "Trasabilitate vârfuri de sculă",
-        "heroSubtitle": "Vârfurile de sculă sunt identificate unic cu Datamatrix; potrivirea produs–sculă, durata de viață a sculei și procesul de ascuțire sunt făcute trasabile.",
-        "summary": "La fabrica unui furnizor din industria auto, vârfurile de sculă folosite în producție au fost urmărite cu un sistem bazat pe Datamatrix. Proiectul a făcut trasabile potrivirea corectă produs–sculă, durata de viață a sculei și procesul de ascuțire.",
+        "heroSubtitle": "Vârfurile de sculă sunt identificate unic cu DataMatrix; potrivirea produs–sculă, durata de viață a sculei și procesul de ascuțire sunt făcute trasabile.",
+        "summary": "La fabrica unui furnizor din industria auto, vârfurile de sculă folosite în producție au fost urmărite cu un sistem bazat pe DataMatrix. Proiectul a făcut trasabile potrivirea corectă produs–sculă, durata de viață a sculei și procesul de ascuțire.",
         "info": [
           {
             "label": "Anul proiectului",
@@ -5925,7 +5925,7 @@
         "flow": {
           "steps": [
             {
-              "title": "Sculă Datamatrix",
+              "title": "Sculă DataMatrix",
               "sub": "Identitate unică"
             },
             {
@@ -5953,13 +5953,13 @@
             }
           ],
           "band": "OnSuite Trace — trasabilitate a potrivirii, duratei de viață și ascuțirii prin identitatea unică a vârfului de sculă",
-          "caption": "Vârful de sculă este identificat unic cu Datamatrix, citit în producție și potrivirea sa cu produsul verificată; dacă este valid este folosit, iar durata de viață și istoricul de ascuțire sunt urmărite."
+          "caption": "Vârful de sculă este identificat unic cu DataMatrix, citit în producție și potrivirea sa cu produsul verificată; dacă este valid este folosit, iar durata de viață și istoricul de ascuțire sunt urmărite."
         },
         "need": [
           "Era necesar să se asigure utilizarea vârfului de sculă corect pentru fiecare produs; controlul manual implica risc de eroare, iar un vârf de sculă greșit putea cauza probleme de calitate. În plus, imposibilitatea de a urmări durata de viață a sculei și procesele de ascuțire îngreuna planificarea și controlul costurilor."
         ],
         "solution": [
-          "Fiecare vârf de sculă a fost identificat unic prin marcarea cu Datamatrix. În producție, vârful de sculă era citit și potrivirea sa cu produsul verificată; s-a asigurat utilizarea sculei corecte pe produsul corect. Durata de viață a fost urmărită în sistem, iar procesul de ascuțire al sculelor trimise la ascuțit a fost înregistrat."
+          "Fiecare vârf de sculă a fost identificat unic prin marcarea cu DataMatrix. În producție, vârful de sculă era citit și potrivirea sa cu produsul verificată; s-a asigurat utilizarea sculei corecte pe produsul corect. Durata de viață a fost urmărită în sistem, iar procesul de ascuțire a sculelor trimise la ascuțit a fost înregistrat."
         ],
         "details": [
           {
@@ -5968,11 +5968,11 @@
           },
           {
             "title": "Cum a fost prevenită utilizarea unei scule greșite",
-            "text": "Fiecare vârf de sculă este identificat unic prin marcarea cu Datamatrix. În producție, vârful de sculă este citit și potrivirea sa cu produsul este verificată: dacă nu corespunde, se emite o alertă de sculă greșită și operațiunea se oprește; dacă corespunde, scula este folosită. Durata de viață este urmărită în sistem, iar procesul de ascuțire al sculelor trimise la ascuțit este înregistrat."
+            "text": "Fiecare vârf de sculă este identificat unic prin marcarea cu DataMatrix. În producție, vârful de sculă este citit și potrivirea sa cu produsul este verificată: dacă nu corespunde, se emite o alertă de sculă greșită și operațiunea se oprește; dacă corespunde, scula este folosită. Durata de viață este urmărită în sistem, iar procesul de ascuțire a sculelor trimise la ascuțit este înregistrat."
           }
         ],
         "tech": [
-          "Datamatrix",
+          "DataMatrix",
           "Cititoare de cod",
           "PLC",
           "C# SCADA",
@@ -5995,11 +5995,11 @@
           },
           {
             "q": "Cum sunt identificate vârfurile de sculă?",
-            "a": "Fiecare vârf de sculă este identificat unic prin marcarea cu Datamatrix și este citit în producție cu cititoare de cod."
+            "a": "Fiecare vârf de sculă este identificat unic prin marcarea cu DataMatrix și este citit în producție cu cititoare de cod."
           },
           {
             "q": "Pot fi urmărite durata de viață a sculei și ascuțirea?",
-            "a": "Da. Durata de viață a sculei este urmărită în sistem prin identitate unică; procesul de ascuțire al sculelor trimise la ascuțit este înregistrat, iar istoricul de ascuțire al fiecărei scule este trasabil."
+            "a": "Da. Durata de viață a sculei este urmărită în sistem prin identitate unică; procesul de ascuțire a sculelor trimise la ascuțit este înregistrat, iar istoricul de ascuțire al fiecărei scule este trasabil."
           },
           {
             "q": "Sistemul se conectează la ERP-ul existent?",
@@ -6219,7 +6219,7 @@
       "ro": {
         "title": "Integrare în cloud a datelor de trasabilitate",
         "heroSubtitle": "Datele de trasabilitate din Oracle local, integrate cu sistemul cloud global, au asigurat vizibilitate centralizată pentru toate locațiile.",
-        "summary": "La fabrica unui furnizor din industria auto, datele de trasabilitate obținute din producție au fost integrate cu sistemul cloud global al companiei. Proiectul a vizat mutarea datelor din teren din mediul local și făcându-le vizibile la nivel global.",
+        "summary": "La fabrica unui furnizor din industria auto, datele de trasabilitate obținute din producție au fost integrate cu sistemul cloud global al companiei. Proiectul a vizat scoaterea datelor din teren din mediul local și vizibilitatea lor la nivel global.",
         "info": [
           {
             "label": "Anul proiectului",
@@ -6800,7 +6800,7 @@
             }
           ],
           "band": "OnSuite Trace — traceability from operation to packaging via the product–bar relationship",
-          "caption": "Bar and product codes are read; the product–bar relationship and operation status are tracked currently, up to packaging."
+          "caption": "Bar and product codes are read; the product–bar relationship and operation status are kept up to date and tracked up to packaging."
         },
         "need": [
           "It was necessary to know at every stage which products were on which bar and which operation the bars were in; manual tracking weakened the visibility of the product–bar relationship and caused traceability gaps and process-control difficulty."
@@ -7913,7 +7913,7 @@
             },
             {
               "title": "Ieșire ambalare",
-              "sub": "Verificare cod bare",
+              "sub": "Verificare cod de bare",
               "branch": {
                 "label": "NOK",
                 "title": "Deviat pe linia de respingere",
@@ -8166,7 +8166,7 @@
           "caption": "On a recipe change, the mold ID is read via RFID; once the match with the recipe is verified, the PLC grants the machine operating permission."
         },
         "need": [
-          "It was necessary to ensure that the mold appropriate to each recipe was used; manual mold selection carried the risk of the wrong mold and quality/scrap. The inability to track mold life made maintenance and planning difficult."
+          "It was necessary to ensure that the mold appropriate to each recipe was used; manual mold selection carried the risk of using the wrong mold, with the resulting quality and scrap problems. The inability to track mold life made maintenance and planning difficult."
         ],
         "solution": [
           "Mold IDs were read via RFID and matched with the recipe; once the match was verified, the machine was granted operating permission through the PLC, preventing the use of wrong molds. Mold life is tracked via RFID."
@@ -8186,7 +8186,7 @@
           "RFID reader",
           "PLC"
         ],
-        "techNote": "The RFID tags were selected to be resistant to boron oil; integrated with the customer's existing PLC infrastructure.",
+        "techNote": "The RFID tags were selected to be resistant to cutting fluid; the system is integrated with the customer's existing PLC infrastructure.",
         "integrations": [
           "The system integrates with the customer's existing PLC infrastructure; once the match is verified, operating permission is granted to the machine through the PLC."
         ],
@@ -8215,7 +8215,7 @@
           },
           {
             "q": "Are the RFID tags resistant to the production environment?",
-            "a": "In this project the RFID tags were selected to be resistant to boron oil."
+            "a": "In this project the RFID tags were selected to be resistant to cutting fluid."
           }
         ]
       },
@@ -8268,13 +8268,13 @@
             },
             {
               "title": "Urmărire durată matriță",
-              "sub": "Bazat pe RFID"
+              "sub": "Bazată pe RFID"
             }
           ],
           "caption": "La schimbarea rețetei, ID-ul matriței este citit prin RFID; odată verificată potrivirea cu rețeta, PLC-ul acordă mașinii permisiunea de funcționare."
         },
         "need": [
-          "Era necesar să se asigure utilizarea matriței corespunzătoare fiecărei rețete; selecția manuală a matrițelor implica riscul matriței greșite și al calității/rebutului. Imposibilitatea de a urmări durata de viață a matrițelor îngreuna mentenanța și planificarea."
+          "Era necesar să se asigure utilizarea matriței corespunzătoare fiecărei rețete; selecția manuală a matrițelor implica riscul utilizării unei matrițe greșite și, implicit, probleme de calitate și rebuturi. Imposibilitatea de a urmări durata de viață a matrițelor îngreuna mentenanța și planificarea."
         ],
         "solution": [
           "ID-urile matrițelor au fost citite prin RFID și potrivite cu rețeta; odată verificată potrivirea, mașinii i s-a acordat permisiunea de funcționare prin PLC, prevenind utilizarea matrițelor greșite. Durata de viață a matrițelor este urmărită prin RFID."
@@ -8294,7 +8294,7 @@
           "Cititor RFID",
           "PLC"
         ],
-        "techNote": "Etichetele RFID au fost alese rezistente la uleiul de bor; integrate cu infrastructura PLC existentă a clientului.",
+        "techNote": "Au fost alese etichete RFID rezistente la emulsia de răcire; sistemul este integrat cu infrastructura PLC existentă a clientului.",
         "integrations": [
           "Sistemul se integrează cu infrastructura PLC existentă a clientului; odată verificată potrivirea, permisiunea de funcționare este acordată mașinii prin PLC."
         ],
@@ -8323,7 +8323,7 @@
           },
           {
             "q": "Etichetele RFID sunt rezistente la mediul de producție?",
-            "a": "În acest proiect etichetele RFID au fost alese rezistente la uleiul de bor."
+            "a": "În acest proiect etichetele RFID au fost alese rezistente la emulsia de răcire."
           }
         ]
       }
@@ -8588,7 +8588,7 @@
             },
             {
               "title": "Nr. serie cutie",
-              "sub": "Citire cod bare"
+              "sub": "Citire cod de bare"
             },
             {
               "title": "Control timbru fiscal",
@@ -9448,7 +9448,7 @@
       },
       "en": {
         "title": "Case/Pallet Shipment Traceability",
-        "heroSubtitle": "From production to the customer, the case–pallet chain and external-warehouse transfers is tracked end to end on a single platform.",
+        "heroSubtitle": "From production to the customer, the case–pallet chain and external-warehouse transfers are tracked end to end on a single platform.",
         "summary": "At a food producer's plant, traceability was achieved in production and shipment on a case and pallet basis; product movement between locations, including external warehouses, was tracked.",
         "info": [
           {
@@ -9553,7 +9553,7 @@
       },
       "ro": {
         "title": "Trasabilitate expediere cutii/paleți",
-        "heroSubtitle": "De la producție la client, lanțul cutie–palet și transferurile către depozitele externe este urmărit cap la cap pe o singură platformă.",
+        "heroSubtitle": "De la producție la client, lanțul cutie–palet și transferurile către depozitele externe sunt urmărite cap la cap pe o singură platformă.",
         "summary": "La fabrica unui producător din industria alimentară, trasabilitatea a fost asigurată în producție și expediere pe bază de cutie și palet; mișcarea produselor între locații, inclusiv depozitele externe, a fost urmărită.",
         "info": [
           {
@@ -9953,7 +9953,7 @@
           "Cameră",
           "PLC"
         ],
-        "techNote": "Camera inspectează prezența componentelor; rezultatul este evaluat prin PLC și se ia măsură pentru produsele lipsă/defecte.",
+        "techNote": "Camera inspectează prezența componentelor; rezultatul este evaluat prin PLC și se iau măsuri pentru produsele lipsă/defecte.",
         "integrations": [
           "Sistemul este integrat cu sistemele existente ale clientului; rezultatele controlului sunt partajate, astfel încât procesul de control al calității este monitorizat și gestionat centralizat."
         ],
@@ -9982,7 +9982,7 @@
           },
           {
             "q": "Ce tehnologie este utilizată?",
-            "a": "Cameră și PLC. Camera inspectează prezența componentelor; rezultatul este evaluat prin PLC și se ia măsură pentru produsele lipsă/defecte."
+            "a": "Cameră și PLC. Camera inspectează prezența componentelor; rezultatul este evaluat prin PLC și se iau măsuri pentru produsele lipsă/defecte."
           }
         ]
       }
@@ -10039,7 +10039,7 @@
           ]
         },
         "need": [
-          "Tutkal nozulunun tıkanması veya kayması durumunda ağız kağıdına yetersiz tutkal uygulanıyor; bu hata görsel olarak fark edilmesi zor olduğu için uzun süre üretimde kalabiliyordu."
+          "Tutkal nozulunun tıkanması veya kayması durumunda ağız kağıdına yetersiz tutkal uygulanıyordu; bu hata görsel olarak fark edilmesi zor olduğu için uzun süre üretimde kalabiliyordu."
         ],
         "solution": [
           "Tutkal uygulama noktasının ardına yerleştirilen kamera tutkal izini görüntüler. Kenar pozisyonu ile hizalama yapıldıktan sonra her şeridin pozisyonu ve genişliği ölçülür. Tolerans dışı sonuç için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
@@ -10098,7 +10098,7 @@
       "en": {
         "title": "Tipping Paper Glue Inspection",
         "heroSubtitle": "The camera measures glue presence, position and width on the tipping paper in-line; the result is sent instantly to the line PLC.",
-        "summary": "When the glue pattern on the tipping paper is missing, shifted or too narrow, the filter and tobacco rod do not join properly, creating a risk of unravelling and quality complaints. The camera images the glue area and checks pattern position and width with edge-based measurement.",
+        "summary": "When the glue pattern on the tipping paper is missing, shifted or too narrow, the filter and tobacco rod do not join properly, creating a risk of unraveling and quality complaints. The camera images the glue area and checks pattern position and width with edge-based measurement.",
         "info": [
           {
             "label": "Project year",
@@ -10147,7 +10147,7 @@
         "details": [
           {
             "title": "Challenge on the Line",
-            "text": "When the glue nozzle clogged or drifted, too little glue reached the tipping paper. Because this defect is hard to see, it could stay in production for a long time. When the glue pattern is missing, shifted or too narrow, the filter and tobacco rod do not join properly, creating a risk of unravelling and quality complaints."
+            "text": "When the glue nozzle clogged or drifted, too little glue reached the tipping paper. Because this defect is hard to see, it could stay in production for a long time. When the glue pattern is missing, shifted or too narrow, the filter and tobacco rod do not join properly, creating a risk of unraveling and quality complaints."
           },
           {
             "title": "How Insufficient Glue Was Caught",
@@ -10168,8 +10168,8 @@
         ],
         "results": [
           "Nozzle clogging / drift detected instantly",
-          "Fewer quality complaints from unravelled products",
-          "Defective production time and scrap minimised",
+          "Fewer quality complaints from unraveled products",
+          "Defective production time and scrap minimized",
           "Integrated with existing PLC and reject system"
         ],
         "faq": [
@@ -10191,14 +10191,14 @@
           },
           {
             "q": "What did the project deliver?",
-            "a": "Nozzle clogging and drift are detected instantly; quality complaints from unravelled products decreased, and defective production time and scrap were minimised."
+            "a": "Nozzle clogging and drift are detected instantly; quality complaints from unraveled products decreased, and defective production time and scrap were minimized."
           }
         ]
       },
       "ro": {
-        "title": "Control Adeziv pe Hârtia Tipping",
+        "title": "Control adeziv pe hârtia tipping",
         "heroSubtitle": "Camera măsoară în linie prezența, poziția și lățimea adezivului pe hârtia tipping; rezultatul ajunge instantaneu la PLC-ul liniei.",
-        "summary": "Când urma de adeziv de pe hârtia tipping lipsește, este deplasată sau prea îngustă, filtrul și bastonul de tutun nu se îmbină corect, cu risc de desfacere și reclamații de calitate. Camera fotografiază zona de adeziv și verifică poziția și lățimea prin măsurare pe margini.",
+        "summary": "Când urma de adeziv de pe hârtia tipping lipsește, este deplasată sau prea îngustă, filtrul și batonul de tutun nu se îmbină corect, cu risc de desfacere și reclamații de calitate. Camera fotografiază zona de adeziv și verifică poziția și lățimea prin măsurare pe margini.",
         "info": [
           {
             "label": "Anul proiectului",
@@ -10247,7 +10247,7 @@
         "details": [
           {
             "title": "Provocarea de pe linie",
-            "text": "Când duza de adeziv se înfunda sau se deplasa, pe hârtia tipping ajungea prea puțin adeziv. Defectul fiind greu de observat, putea rămâne mult timp în producție. Când urma de adeziv lipsește, este deplasată sau prea îngustă, filtrul și bastonul de tutun nu se îmbină corect, cu risc de desfacere și reclamații de calitate."
+            "text": "Când duza de adeziv se înfunda sau se deplasa, pe hârtia tipping ajungea prea puțin adeziv. Defectul fiind greu de observat, putea rămâne mult timp în producție. Când urma de adeziv lipsește, este deplasată sau prea îngustă, filtrul și batonul de tutun nu se îmbină corect, cu risc de desfacere și reclamații de calitate."
           },
           {
             "title": "Cum a fost detectat adezivul insuficient",
@@ -10348,7 +10348,7 @@
           ]
         },
         "need": [
-          "Paketleme hattında farklı ürünler için farklı bandrol tipleri kullanılıyor. Tip karışması, bandrolün kayması ya da eğik yapışması manuel numune kontrolüyle ancak geç fark ediliyor; hatalı ürünün sevkiyata çıkma riski yüksekti."
+          "Paketleme hattında farklı ürünler için farklı bandrol tipleri kullanılıyordu. Tip karışması, bandrolün kayması ya da eğik yapışması manuel numune kontrolüyle ancak geç fark ediliyordu; hatalı ürünün sevkiyata çıkma riski yüksekti."
         ],
         "solution": [
           "Kamera her paketteki bandrolü görüntüler; 2D kod okunarak bandrol tipi aktif ürün reçetesiyle karşılaştırılır, kod pozisyonu üzerinden bandrolün X/Y kayması ve açısı hesaplanır. Tolerans dışı ürün için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
@@ -10430,7 +10430,7 @@
           "steps": [
             {
               "title": "Image Acquisition",
-              "desc": "Synchronised with a trigger sensor, one frame per pack"
+              "desc": "Synchronized with a trigger sensor, one frame per pack"
             },
             {
               "title": "2D Code Reading",
@@ -10459,7 +10459,7 @@
           },
           {
             "title": "How Incorrect Stamps Were Prevented",
-            "text": "Synchronised with a trigger sensor, the camera captures one frame per pack. The 2D code (QR / DataMatrix) is read and the stamp type is matched to the active recipe; the X/Y offset and angle of the stamp are calculated from the code position. The OK / NOK result is sent to the line PLC; out-of-tolerance packs trigger a NOK signal and the existing line handles rejection."
+            "text": "Synchronized with a trigger sensor, the camera captures one frame per pack. The 2D code (QR / DataMatrix) is read and the stamp type is matched to the active recipe; the X/Y offset and angle of the stamp are calculated from the code position. The OK / NOK result is sent to the line PLC; out-of-tolerance packs trigger a NOK signal and the existing line handles rejection."
           }
         ],
         "tech": [
@@ -10503,7 +10503,7 @@
         ]
       },
       "ro": {
-        "title": "Control Tip și Poziție Banderolă",
+        "title": "Control tip și poziție banderolă",
         "heroSubtitle": "Camera verifică la viteza liniei că fiecare banderolă este de tipul corect și în poziția corectă; rezultatul este transmis instantaneu către PLC-ul liniei.",
         "summary": "O banderolă de tip greșit, înclinată sau deplasată înseamnă risc de neconformitate. Camera citește codul 2D pentru a verifica tipul și măsoară poziția și unghiul pentru a verifica amplasarea.",
         "info": [
@@ -10654,7 +10654,7 @@
           ]
         },
         "need": [
-          "Paket grubunda eksik paket olduğunda karton eksik adetle kapanıyor; bu hata karton kapandıktan sonra ancak tartım veya müşteri geri bildirimiyle fark edilebiliyordu."
+          "Paket grubunda eksik paket olduğunda karton eksik adetle kapanıyordu; bu hata karton kapandıktan sonra ancak tartım veya müşteri geri bildirimiyle fark edilebiliyordu."
         ],
         "solution": [
           "Grup oluşturma bölgesine yerleştirilen 3D sensör paketlerin üst yüzeyini tarayarak yükseklik haritası çıkarır. Her paket pozisyonunda beklenen yükseklik aranır. Eksik ya da yanlış oturmuş paket için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
@@ -10809,7 +10809,7 @@
         ]
       },
       "ro": {
-        "title": "Control Pachet Lipsă DC",
+        "title": "Control pachet lipsă DC",
         "heroSubtitle": "Un senzor 3D măsoară profilul de înălțime al grupului de pachete pentru a detecta pachetele lipsă; rezultatul ajunge instantaneu la PLC-ul liniei.",
         "summary": "Un singur pachet lipsă din grupul care intră în cartuș înseamnă un cartuș incomplet și o reclamație. Imprimarea și ambalajul lucios pot induce în eroare o cameră 2D; măsurarea 3D citește înălțimea reală pe fiecare poziție și detectează sigur pachetul lipsă.",
         "info": [
@@ -10960,7 +10960,7 @@
           ]
         },
         "need": [
-          "Farklı paket tipleri farklı filtre dizilimi ve filtre tipi gerektiriyor. Cepte eksik, yanlış tipte veya hatalı dizilmiş filtre paket kapandıktan sonra tespit edilemiyor; hatalı paket son kontrolden kaçabiliyordu."
+          "Farklı paket tipleri farklı filtre dizilimi ve filtre tipi gerektiriyordu. Cepte eksik, yanlış tipte veya hatalı dizilmiş filtre paket kapandıktan sonra tespit edilemiyordu; hatalı paket son kontrolden kaçabiliyordu."
         ],
         "solution": [
           "Kamera her çevrimde cepteki tüm grubu görüntüler. Aktif reçeteye göre dizilim şablonu yüklenir; her konumda filtre varlığı, filtre tipi ve dizilime uygunluk kontrol edilir. Hatalı grup için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
@@ -11115,7 +11115,7 @@
         ]
       },
       "ro": {
-        "title": "Control Filtru Edge cu Cameră (în Buzunar)",
+        "title": "Control filtru Edge cu cameră (în buzunar)",
         "heroSubtitle": "În buzunarul mașinii de ambalat, tipul filtrului, filtrele lipsă și aranjarea sunt verificate într-o singură imagine; rezultatul ajunge instantaneu la PLC-ul liniei.",
         "summary": "Filtrele sunt grupate în buzunare înainte de a intra în pachet, iar fiecare tip de pachet are propria aranjare. Un filtru lipsă, de tip greșit sau aranjat greșit înseamnă un pachet final defect. Camera fotografiază fiecare buzunar și evaluează întregul grup deodată.",
         "info": [
@@ -11266,10 +11266,10 @@
           ]
         },
         "need": [
-          "Dakikada 20.000 filtre üreten hatta uç yüzeydeki deformasyonlar ve karışan filtre tipleri insan gözüyle yakalanamıyor; hatalı filtreler bir sonraki prosese taşınıyordu."
+          "Dakikada 20.000 filtre üreten hatta uç yüzeydeki deformasyonlar ve karışan filtre tipleri insan gözüyle yakalanamıyordu; hatalı filtreler bir sonraki prosese taşınıyordu."
         ],
         "solution": [
-          "Kamera her filtrenin uç yüzeyini görüntüler. Görüntü ikili hale getirilerek dairesellik ve kontur bütünlüğü ölçülür, renk ve yüzey özellikleriyle filtre tipi doğrulanır. Tolerans dışı filtre için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
+          "Kamera her filtrenin uç yüzeyini görüntüler. Görüntü ikili hâle getirilerek dairesellik ve kontur bütünlüğü ölçülür, renk ve yüzey özellikleriyle filtre tipi doğrulanır. Tolerans dışı filtre için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
         ],
         "details": [
           {
@@ -11278,7 +11278,7 @@
           },
           {
             "title": "Hatalı Filtre Nasıl Durduruldu",
-            "text": "Kamera, kısa pozlama ve senkron aydınlatma ile hareket hâlindeki her filtrenin uç yüzeyini görüntüler. Uç yüzey gri ton / renk filtresiyle ayrıştırılır; görüntü ikili hale getirilerek dairesellik ve kontur bütünlüğü ölçülür, renk ve yüzey özellikleriyle filtre tipi doğrulanır. OK / NOK sonucu hat PLC'sine iletilir; tolerans dışı filtre için NOK sinyali gönderilir ve ret işlemini mevcut hat yapar."
+            "text": "Kamera, kısa pozlama ve senkron aydınlatma ile hareket hâlindeki her filtrenin uç yüzeyini görüntüler. Uç yüzey gri ton / renk filtresiyle ayrıştırılır; görüntü ikili hâle getirilerek dairesellik ve kontur bütünlüğü ölçülür, renk ve yüzey özellikleriyle filtre tipi doğrulanır. OK / NOK sonucu hat PLC'sine iletilir; tolerans dışı filtre için NOK sinyali gönderilir ve ret işlemini mevcut hat yapar."
           }
         ],
         "tech": [
@@ -11348,11 +11348,11 @@
           "steps": [
             {
               "title": "High-Speed Imaging",
-              "desc": "Short exposure and synchronised lighting on moving filters"
+              "desc": "Short exposure and synchronized lighting on moving filters"
             },
             {
               "title": "Pre-processing",
-              "desc": "End face isolated with gray / colour filtering"
+              "desc": "End face isolated with gray / color filtering"
             },
             {
               "title": "Shape & Type Analysis",
@@ -11368,7 +11368,7 @@
           "On a line producing 20,000 filters per minute, end-face deformations and mixed filter types could not be caught by the human eye; defective filters were carried into the next process."
         ],
         "solution": [
-          "The camera images every filter end face. The image is binarised to measure circularity and contour integrity, and the filter type is verified by colour and surface features. Out-of-tolerance filters trigger a NOK signal to the PLC; the existing line handles rejection."
+          "The camera images every filter end face. The image is binarized to measure circularity and contour integrity, and the filter type is verified by color and surface features. Out-of-tolerance filters trigger a NOK signal to the PLC; the existing line handles rejection."
         ],
         "details": [
           {
@@ -11377,7 +11377,7 @@
           },
           {
             "title": "How Defective Filters Were Stopped",
-            "text": "Using short exposure and synchronised lighting, the camera images the end face of every moving filter. The end face is isolated with gray / colour filtering; the image is binarised to measure circularity and contour integrity, and the filter type is verified by colour and surface features. The OK / NOK result is sent to the line PLC; out-of-tolerance filters trigger a NOK signal and the existing line handles rejection."
+            "text": "Using short exposure and synchronized lighting, the camera images the end face of every moving filter. The end face is isolated with gray / color filtering; the image is binarized to measure circularity and contour integrity, and the filter type is verified by color and surface features. The OK / NOK result is sent to the line PLC; out-of-tolerance filters trigger a NOK signal and the existing line handles rejection."
           }
         ],
         "tech": [
@@ -11389,7 +11389,7 @@
         "techNote": "High-speed image processing evaluates every filter without slowing the line.",
         "integrations": [],
         "criteria": [
-          "End-face circularity · contour integrity / deformation · filter type matches recipe · colour and gray-level deviation. Thresholds are set per filter type in the recipe."
+          "End-face circularity · contour integrity / deformation · filter type matches recipe · color and gray-level deviation. Thresholds are set per filter type in the recipe."
         ],
         "results": [
           "100% filter inspection at full line speed",
@@ -11404,11 +11404,11 @@
           },
           {
             "q": "Which defects are detected on a filter?",
-            "a": "End-face circularity, contour integrity / deformation, whether the filter type matches the recipe, and colour and gray-level deviation are checked."
+            "a": "End-face circularity, contour integrity / deformation, whether the filter type matches the recipe, and color and gray-level deviation are checked."
           },
           {
             "q": "How is the filter type verified?",
-            "a": "The filter type is verified by colour and surface features; thresholds are set per filter type in the recipe."
+            "a": "The filter type is verified by color and surface features; thresholds are set per filter type in the recipe."
           },
           {
             "q": "What happens to an out-of-tolerance filter?",
@@ -11416,12 +11416,12 @@
           },
           {
             "q": "How is a moving filter imaged?",
-            "a": "A high-speed camera and LED lighting are used; moving filters are imaged with short exposure and synchronised lighting."
+            "a": "A high-speed camera and LED lighting are used; moving filters are imaged with short exposure and synchronized lighting."
           }
         ]
       },
       "ro": {
-        "title": "Control Filtru Edge — 20.000 Filtre / Minut",
+        "title": "Control filtru Edge — 20.000 filtre / minut",
         "heroSubtitle": "Fețele frontale ale filtrelor sunt fotografiate una câte una la 20.000 de filtre pe minut; deformarea și tipul greșit de filtru sunt detectate instantaneu.",
         "summary": "Pe o linie de filtre de mare viteză, un singur filtru deformat sau de tip greșit poate deveni o reclamație de calitate. Camera fotografiază fața frontală a fiecărui filtru; integritatea formei și tipul filtrului sunt evaluate instantaneu.",
         "info": [
@@ -11572,7 +11572,7 @@
           ]
         },
         "need": [
-          "Bant bobininin bitmesi, kesici arızası veya bandın kayması durumunda kolilerin bir kısmı eksik bantla kapanıyor; bu koliler paletlemede ve sevkiyatta açılarak hasara yol açıyordu."
+          "Bant bobininin bitmesi, kesici arızası veya bandın kayması durumunda kolilerin bir kısmı eksik bantla kapanıyordu; bu koliler paletlemede ve sevkiyatta açılarak hasara yol açıyordu."
         ],
         "solution": [
           "Bantlama makinesi çıkışına kamera konumlandırıldı. Koli kenarları referans alınarak bant bölgesi belirlenir, bant boyunca süreklilik ve genişlik taranır. Kopuk, eksik veya kaymış bant için NOK sinyali PLC'ye gönderilir; ret işlemi mevcut hat tarafından yapılır."
@@ -11671,7 +11671,7 @@
           ]
         },
         "need": [
-          "When the tape roll ran out, the cutter failed or the tape drifted, some cases were sealed with incomplete tape; these opened during palletising and shipment, causing damage."
+          "When the tape roll ran out, the cutter failed or the tape drifted, some cases were sealed with incomplete tape; these opened during palletizing and shipment, causing damage."
         ],
         "solution": [
           "A camera was positioned at the taping machine exit. The tape zone is defined from the case edges and continuity and width are scanned along the tape. Broken, missing or shifted tape triggers a NOK signal to the PLC; the existing line handles rejection."
@@ -11679,7 +11679,7 @@
         "details": [
           {
             "title": "Challenge on the Line",
-            "text": "When the tape roll ran out, the cutter failed or the tape drifted, some cases were sealed with incomplete tape. These cases opened during palletising and shipment, causing damage."
+            "text": "When the tape roll ran out, the cutter failed or the tape drifted, some cases were sealed with incomplete tape. These cases opened during palletizing and shipment, causing damage."
           },
           {
             "title": "How Under-Taped Cases Were Prevented",
@@ -11695,18 +11695,18 @@
         "techNote": "Recipe-based measurement zones can be defined for different case sizes.",
         "integrations": [],
         "criteria": [
-          "Tape presence · tape continuity (breaks / gaps) · tape width · tape position relative to the case centre."
+          "Tape presence · tape continuity (breaks / gaps) · tape width · tape position relative to the case center."
         ],
         "results": [
           "Shipment of open / under-taped cases prevented",
           "Roll run-out and cutter failure detected instantly",
-          "Less product damage in palletising and transport",
+          "Less product damage in palletizing and transport",
           "Integrated with existing PLC and reject system"
         ],
         "faq": [
           {
             "q": "What is checked on the case tape?",
-            "a": "Tape presence, tape continuity (breaks / gaps), tape width and tape position relative to the case centre are checked."
+            "a": "Tape presence, tape continuity (breaks / gaps), tape width and tape position relative to the case center are checked."
           },
           {
             "q": "What happens to a case with broken or missing tape?",
@@ -11722,12 +11722,12 @@
           },
           {
             "q": "What did the project deliver?",
-            "a": "Shipment of open or under-taped cases is prevented, roll run-out and cutter failure are detected instantly, and product damage in palletising and transport decreased."
+            "a": "Shipment of open or under-taped cases is prevented, roll run-out and cutter failure are detected instantly, and product damage in palletizing and transport decreased."
           }
         ]
       },
       "ro": {
-        "title": "Control Continuitate Bandă Adezivă Bax",
+        "title": "Control continuitate bandă adezivă bax",
         "heroSubtitle": "După închiderea baxului, continuitatea benzii este verificată cu camera; pentru bandă ruptă, lipsă sau deplasată rezultatul ajunge instantaneu la PLC.",
         "summary": "O bandă adezivă ruptă sau lipsă poate face ca baxul să se deschidă în timpul transportului, ducând la deteriorarea produsului. Camera de la ieșirea mașinii de bandat fotografiază partea superioară a fiecărui bax și verifică dacă banda este continuă și corect poziționată.",
         "info": [
@@ -11998,7 +11998,7 @@
           "LED Lighting",
           "PLC Integration"
         ],
-        "techNote": "Compact installation minimises mechanical changes to the existing packer.",
+        "techNote": "Compact installation minimizes mechanical changes to the existing packer.",
         "integrations": [],
         "criteria": [
           "Tear tape presence · tape position (up / down offset) · tape continuity · tape contrast suitability."
@@ -12024,7 +12024,7 @@
           },
           {
             "q": "How was the camera fitted to the packing machine?",
-            "a": "A camera and lighting were integrated at a suitable station of the packer. The compact installation minimises mechanical changes to the existing packer."
+            "a": "A camera and lighting were integrated at a suitable station of the packer. The compact installation minimizes mechanical changes to the existing packer."
           },
           {
             "q": "What did the project deliver?",
@@ -12033,7 +12033,7 @@
         ]
       },
       "ro": {
-        "title": "Control Bandă de Rupere",
+        "title": "Control bandă de rupere",
         "heroSubtitle": "Camera verifică în linie prezența și poziția benzii de rupere pe ambalajul pachetului; rezultatul ajunge instantaneu la PLC-ul liniei.",
         "summary": "Banda de rupere permite deschiderea ușoară a pachetului; o bandă ruptă, lipsă sau deplasată afectează direct experiența consumatorului. Camera integrată în mașina de ambalat fotografiază banda pe fiecare pachet și îi verifică prezența și poziția.",
         "info": [
@@ -12586,7 +12586,7 @@
       },
       "en": {
         "title": "Filter Tracking RFID Project",
-        "heroSubtitle": "Filters are tracked via RFID; the filter–work-order (SKU) and expiry-date compliance is not verified, the machine does not run.",
+        "heroSubtitle": "Filters are tracked via RFID; unless the filter–work-order (SKU) match and expiry-date compliance are verified, the machine does not run.",
         "summary": "At a cigarette plant, traceability and correct material were targeted in feeding filters to the cigarette production machines. The project aimed to ensure the filter–work-order match.",
         "info": [
           {
@@ -12694,7 +12694,7 @@
       },
       "ro": {
         "title": "Proiect RFID urmărire filtre",
-        "heroSubtitle": "Filtrele sunt urmărite prin RFID; conformitatea filtru–comandă de lucru (SKU) și data de expirare nu este verificată, mașina nu funcționează.",
+        "heroSubtitle": "Filtrele sunt urmărite prin RFID; dacă conformitatea filtru–comandă de lucru (SKU) și data de expirare nu sunt verificate, mașina nu funcționează.",
         "summary": "La o fabrică de țigarete, s-au vizat trasabilitatea și materialul corect la alimentarea filtrelor către mașinile de producție a țigaretelor. Proiectul a vizat asigurarea potrivirii filtru–comandă de lucru.",
         "info": [
           {
@@ -12911,7 +12911,7 @@
       "en": {
         "title": "Carton Case Deformation Inspection — 3D",
         "heroSubtitle": "An LMI 3D laser profile sensor builds a height map of the case surface; dents, collapses and bulges are detected automatically.",
-        "summary": "Dents and collapses on a case cannot be reliably distinguished by a 2D camera because of print, colour and lighting variations. 3D laser profiling measures the real surface height, enabling print-independent, geometric deformation inspection.",
+        "summary": "Dents and collapses on a case cannot be reliably distinguished by a 2D camera because of print, color and lighting variations. 3D laser profiling measures the real surface height, enabling print-independent, geometric deformation inspection.",
         "info": [
           {
             "label": "Project year",
@@ -12955,16 +12955,16 @@
           "Dents, collapses and corner deformations on cases prepared for shipment were sorted inconsistently by manual checks; deformed cases led to damage and return complaints at the customer."
         ],
         "solution": [
-          "An LMI 3D sensor above the conveyor scans the surface as each case passes and builds a height map. The surface is analysed against a reference plane to measure collapse and bulge areas. Out-of-limit cases trigger a NOK signal to the PLC; the existing line handles rejection."
+          "An LMI 3D sensor above the conveyor scans the surface as each case passes and builds a height map. The surface is analyzed against a reference plane to measure collapse and bulge areas. Out-of-limit cases trigger a NOK signal to the PLC; the existing line handles rejection."
         ],
         "details": [
           {
             "title": "Challenge on the Line",
-            "text": "Dents, collapses and corner deformations on cases prepared for shipment were sorted inconsistently by manual checks. Deformed cases led to damage and return complaints at the customer. A 2D camera could not reliably distinguish dents and collapses either, because of print, colour and lighting variations."
+            "text": "Dents, collapses and corner deformations on cases prepared for shipment were sorted inconsistently by manual checks. Deformed cases led to damage and return complaints at the customer. A 2D camera could not reliably distinguish dents and collapses either, because of print, color and lighting variations."
           },
           {
             "title": "How Deformed Cases Were Stopped Before Shipment",
-            "text": "An LMI 3D sensor above the conveyor performs a laser profile scan as each case passes and builds a height map of the case surface. The surface is analysed against a reference plane to measure collapse and bulge areas. The OK / NOK result is sent to the line PLC; out-of-limit cases trigger a NOK signal and the existing line handles rejection."
+            "text": "An LMI 3D sensor above the conveyor performs a laser profile scan as each case passes and builds a height map of the case surface. The surface is analyzed against a reference plane to measure collapse and bulge areas. The OK / NOK result is sent to the line PLC; out-of-limit cases trigger a NOK signal and the existing line handles rejection."
           }
         ],
         "tech": [
@@ -12973,14 +12973,14 @@
           "3D Height Analysis",
           "PLC Integration"
         ],
-        "techNote": "Height-based measurement is unaffected by case print and colour.",
+        "techNote": "Height-based measurement is unaffected by case print and color.",
         "integrations": [],
         "criteria": [
           "Top surface flatness deviation · collapse depth and area · bulge height · case dimension tolerances. Limits are set per case type in the recipe."
         ],
         "results": [
           "Deformed cases stopped before shipment",
-          "Reliable inspection independent of print / colour",
+          "Reliable inspection independent of print / color",
           "Fewer damage and return complaints",
           "Integrated with existing PLC and reject system"
         ],
@@ -12994,8 +12994,8 @@
             "a": "Out-of-limit cases trigger a NOK signal to the PLC; the existing line handles rejection."
           },
           {
-            "q": "Do the print and colour on the case affect the measurement?",
-            "a": "No. Height-based measurement is unaffected by case print and colour; the inspection is geometric and print-independent."
+            "q": "Do the print and color on the case affect the measurement?",
+            "a": "No. Height-based measurement is unaffected by case print and color; the inspection is geometric and print-independent."
           },
           {
             "q": "Can the limits be set for different case types?",
@@ -13003,12 +13003,12 @@
           },
           {
             "q": "Why was 3D measurement used instead of a 2D camera?",
-            "a": "Dents and collapses cannot be reliably distinguished by a 2D camera because of print, colour and lighting variations, whereas LMI Gocator 3D laser profiling measures the real surface height."
+            "a": "Dents and collapses cannot be reliably distinguished by a 2D camera because of print, color and lighting variations, whereas LMI Gocator 3D laser profiling measures the real surface height."
           }
         ]
       },
       "ro": {
-        "title": "Control Deformare Bax Carton — 3D",
+        "title": "Control deformare bax carton — 3D",
         "heroSubtitle": "Senzorul de profil laser 3D LMI generează harta de înălțime a suprafeței baxului; adânciturile, prăbușirile și umflăturile sunt detectate automat.",
         "summary": "Adânciturile și prăbușirile de pe bax nu pot fi distinse fiabil de o cameră 2D din cauza variațiilor de imprimare, culoare și lumină. Profilul laser 3D măsoară înălțimea reală a suprafeței, permițând un control geometric, independent de imprimare.",
         "info": [
@@ -13170,7 +13170,7 @@
           "caption": "Üretim emrine göre palet etiketi basılır, koli okunup palete eşleştirilir; kara listedeki ürünler engellenir, uygun paletler SAP WMS'e aktarılır."
         },
         "need": [
-          "Paletleme ve etiketlemenin daha güvenilir, otomatik ve izlenebilir olması gerekiyordu; palet etiketinin doğru basılması, koli–palet eşleşmesi ve üretim emri/ayrıştırma manuel yürütmesinden kaynaklı hata riskinin giderilmesi gerekiyordu."
+          "Paletleme ve etiketlemenin daha güvenilir, otomatik ve izlenebilir olması gerekiyordu; palet etiketinin doğru basılması, koli–palet eşleşmesi ve üretim emri ve ayrıştırmanın manuel yürütülmesinden kaynaklanan hata riskinin giderilmesi gerekiyordu."
         ],
         "solution": [
           "Paletleme SCADA'sı ve PLC'si yenilendi; yazıcılarla palet etiketleri basıldı, koli etiketleri okunarak koli–palet eşleşmesi sağlandı. Üretim emri başlatma düzenlendi, ayrıştırma hatları otomatik planlandı ve kara liste uygulamasıyla izin verilmeyen ürünler engellendi."
@@ -13470,7 +13470,7 @@
           },
           {
             "label": "Sistem entegrasyonu",
-            "value": "SAP-WMS"
+            "value": "SAP WMS"
           }
         ],
         "flow": {
@@ -13493,7 +13493,7 @@
               "variant": "main"
             },
             {
-              "title": "SAP-WMS",
+              "title": "SAP WMS",
               "sub": "Sevkiyat kaydı"
             }
           ],
@@ -13512,7 +13512,7 @@
           },
           {
             "title": "Hatalı Barkodlu Sevkiyat Nasıl Engellendi",
-            "text": "Çıkış rampasındaki barkod kapı sisteminde okuyucular tüm palet etiketlerini otomatik okur, PLC kapı akışını yönetir. C# SCADA okunan etiketleri SAP-WMS'ten alınan sevkiyat iş emirleriyle karşılaştırır; eşleşenleri onaylar, uyuşmazlıkta operatörü anında uyarır. Eşleşen palet barkodları ve sevkiyat numarası SAP-WMS'e geri yazılır."
+            "text": "Çıkış rampasındaki barkod kapı sisteminde okuyucular tüm palet etiketlerini otomatik okur, PLC kapı akışını yönetir. C# SCADA okunan etiketleri SAP WMS'ten alınan sevkiyat iş emirleriyle karşılaştırır; eşleşenleri onaylar, uyuşmazlıkta operatörü anında uyarır. Eşleşen palet barkodları ve sevkiyat numarası SAP WMS'e geri yazılır."
           }
         ],
         "tech": [
@@ -13522,18 +13522,18 @@
         ],
         "techNote": "Okuyucular paletleri tarar, PLC kapı akışını yönetir, C# tabanlı SCADA eşleştirme, uyarı ve veri aktarımını yürütür.",
         "integrations": [
-          "SAP-WMS ile entegre çalışır: sevkiyat iş emirlerini otomatik alır; eşleşen palet barkodlarını ve sevkiyat numarasını SAP-WMS'e geri yazar."
+          "SAP WMS ile entegre çalışır: sevkiyat iş emirlerini otomatik alır; eşleşen palet barkodlarını ve sevkiyat numarasını SAP WMS'e geri yazar."
         ],
         "results": [
           "Sevkiyat çıkışında %100 otomatik palet doğrulaması",
           "Eksik ve hatalı barkodlu ürün sevkiyatının önlenmesi",
           "Operatöre anlık uyuşmazlık uyarısı",
-          "SAP-WMS'e doğrulanmış sevkiyat kaydı"
+          "SAP WMS'e doğrulanmış sevkiyat kaydı"
         ],
         "faq": [
           {
             "q": "Sistem mevcut depo yönetim sistemine bağlanır mı?",
-            "a": "Evet. Bu projede sistem SAP-WMS ile entegre çalışır; sevkiyat iş emirlerini otomatik alır ve sonuçları SAP-WMS'e geri yazar."
+            "a": "Evet. Bu projede sistem SAP WMS ile entegre çalışır; sevkiyat iş emirlerini otomatik alır ve sonuçları SAP WMS'e geri yazar."
           },
           {
             "q": "Palet etiketi iş emriyle uyuşmazsa ne oluyor?",
@@ -13541,7 +13541,7 @@
           },
           {
             "q": "Sevkiyat sonunda ne kaydediliyor?",
-            "a": "Eşleşen palet barkodları ve sevkiyat numarası SAP-WMS'e geri yazılır; böylece SAP-WMS'te doğrulanmış sevkiyat kaydı oluşur."
+            "a": "Eşleşen palet barkodları ve sevkiyat numarası SAP WMS'e geri yazılır; böylece SAP WMS'te doğrulanmış sevkiyat kaydı oluşur."
           },
           {
             "q": "Tüm paletler kontrol ediliyor mu?",
@@ -13572,7 +13572,7 @@
           },
           {
             "label": "System integration",
-            "value": "SAP-WMS"
+            "value": "SAP WMS"
           }
         ],
         "flow": {
@@ -13595,7 +13595,7 @@
               "variant": "main"
             },
             {
-              "title": "SAP-WMS",
+              "title": "SAP WMS",
               "sub": "Shipment record"
             }
           ],
@@ -13614,7 +13614,7 @@
           },
           {
             "title": "How Shipments with Incorrect Barcodes Were Prevented",
-            "text": "In the barcode gate system at the exit ramp, the readers automatically read all pallet labels and the PLC manages the gate flow. The C# SCADA compares the labels read with the shipment work orders retrieved from SAP-WMS; it approves matches and instantly alerts the operator on any mismatch. Matched pallet barcodes and the shipment number are written back to SAP-WMS."
+            "text": "In the barcode gate system at the exit ramp, the readers automatically read all pallet labels and the PLC manages the gate flow. The C# SCADA compares the labels read with the shipment work orders retrieved from SAP WMS; it approves matches and instantly alerts the operator on any mismatch. Matched pallet barcodes and the shipment number are written back to SAP WMS."
           }
         ],
         "tech": [
@@ -13624,18 +13624,18 @@
         ],
         "techNote": "Readers scan the pallets, the PLC manages the gate flow, and the C#-based SCADA handles matching, alerts, and data transfer.",
         "integrations": [
-          "It integrates with SAP-WMS: it automatically retrieves shipment work orders and writes matched pallet barcodes and the shipment number back to SAP-WMS."
+          "It integrates with SAP WMS: it automatically retrieves shipment work orders and writes matched pallet barcodes and the shipment number back to SAP WMS."
         ],
         "results": [
           "100% automatic pallet verification at shipment exit",
           "Prevention of shipping products with missing or incorrect barcodes",
           "Instant mismatch alert to the operator",
-          "Verified shipment record to SAP-WMS"
+          "Verified shipment record to SAP WMS"
         ],
         "faq": [
           {
             "q": "Does the system connect to an existing warehouse management system?",
-            "a": "Yes. In this project the system integrates with SAP-WMS; it automatically retrieves shipment work orders and writes the results back to SAP-WMS."
+            "a": "Yes. In this project the system integrates with SAP WMS; it automatically retrieves shipment work orders and writes the results back to SAP WMS."
           },
           {
             "q": "What happens if a pallet label does not match the work order?",
@@ -13643,7 +13643,7 @@
           },
           {
             "q": "What is recorded at the end of the shipment?",
-            "a": "Matched pallet barcodes and the shipment number are written back to SAP-WMS, creating a verified shipment record in SAP-WMS."
+            "a": "Matched pallet barcodes and the shipment number are written back to SAP WMS, creating a verified shipment record in SAP WMS."
           },
           {
             "q": "Are all pallets checked?",
@@ -13674,7 +13674,7 @@
           },
           {
             "label": "Integrare de sistem",
-            "value": "SAP-WMS"
+            "value": "SAP WMS"
           }
         ],
         "flow": {
@@ -13697,7 +13697,7 @@
               "variant": "main"
             },
             {
-              "title": "SAP-WMS",
+              "title": "SAP WMS",
               "sub": "Înregistrare expediere"
             }
           ],
@@ -13716,7 +13716,7 @@
           },
           {
             "title": "Cum a fost prevenită expedierea cu coduri de bare greșite",
-            "text": "În sistemul de poartă cu cod de bare de la rampa de ieșire, cititoarele citesc automat toate etichetele paleților, iar PLC-ul gestionează fluxul porții. C# SCADA compară etichetele citite cu comenzile de expediere preluate din SAP-WMS; aprobă potrivirile și alertează instantaneu operatorul la orice neconcordanță. Codurile de bare ale paleților potriviți și numărul de expediere sunt scrise înapoi în SAP-WMS."
+            "text": "În sistemul de poartă cu cod de bare de la rampa de ieșire, cititoarele citesc automat toate etichetele paleților, iar PLC-ul gestionează fluxul porții. C# SCADA compară etichetele citite cu comenzile de expediere preluate din SAP WMS; aprobă potrivirile și alertează instantaneu operatorul la orice neconcordanță. Codurile de bare ale paleților potriviți și numărul de expediere sunt scrise înapoi în SAP WMS."
           }
         ],
         "tech": [
@@ -13726,18 +13726,18 @@
         ],
         "techNote": "Cititoarele scanează paleții, PLC-ul gestionează fluxul porții, iar SCADA bazat pe C# gestionează potrivirea, alertele și transferul de date.",
         "integrations": [
-          "Se integrează cu SAP-WMS: preia automat comenzile de expediere și scrie înapoi în SAP-WMS codurile de bare ale paleților potriviți și numărul de expediere."
+          "Se integrează cu SAP WMS: preia automat comenzile de expediere și scrie înapoi în SAP WMS codurile de bare ale paleților potriviți și numărul de expediere."
         ],
         "results": [
           "Verificare automată 100% a paleților la ieșirea de expediere",
           "Prevenirea expedierii produselor cu coduri de bare lipsă sau greșite",
           "Alertă instantanee de neconcordanță către operator",
-          "Înregistrare de expediere verificată în SAP-WMS"
+          "Înregistrare de expediere verificată în SAP WMS"
         ],
         "faq": [
           {
             "q": "Sistemul se conectează la sistemul existent de gestionare a depozitului?",
-            "a": "Da. În acest proiect sistemul se integrează cu SAP-WMS; preia automat comenzile de expediere și scrie rezultatele înapoi în SAP-WMS."
+            "a": "Da. În acest proiect sistemul se integrează cu SAP WMS; preia automat comenzile de expediere și scrie rezultatele înapoi în SAP WMS."
           },
           {
             "q": "Ce se întâmplă dacă eticheta paletului nu se potrivește cu comanda?",
@@ -13745,7 +13745,7 @@
           },
           {
             "q": "Ce se înregistrează la finalul expedierii?",
-            "a": "Codurile de bare ale paleților potriviți și numărul de expediere sunt scrise înapoi în SAP-WMS, rezultând o înregistrare de expediere verificată în SAP-WMS."
+            "a": "Codurile de bare ale paleților potriviți și numărul de expediere sunt scrise înapoi în SAP WMS, rezultând o înregistrare de expediere verificată în SAP WMS."
           },
           {
             "q": "Sunt verificați toți paleții?",
@@ -13768,8 +13768,8 @@
       },
       "tr": {
         "title": "DataMatrix Kalite Ölçüm Tezgahı",
-        "heroSubtitle": "Datamatrix kodların baskı kalitesi uluslararası standartlara göre derecelendirilir; düşük kaliteli kodlar kaynağında tespit edilir.",
-        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında ürünler üzerindeki Datamatrix kodlarının baskı kalitesini ölçen bir DM kalite derecelendirme tezgahı kuruldu. Amaç, son kullanıcıda okunamayan kod sorununu kaynağında önlemekti.",
+        "heroSubtitle": "DataMatrix kodların baskı kalitesi uluslararası standartlara göre derecelendirilir; düşük kaliteli kodlar kaynağında tespit edilir.",
+        "summary": "Bir otomotiv yan sanayi üreticisinin fabrikasında ürünler üzerindeki DataMatrix kodlarının baskı kalitesini ölçen bir DM kalite derecelendirme tezgahı kuruldu. Amaç, son kullanıcıda okunamayan kod sorununu kaynağında önlemekti.",
         "info": [
           {
             "label": "Proje yılı",
@@ -13836,7 +13836,7 @@
           "Fabrikadan çıkan ürünlerdeki DM kodları son kullanıcıda okunamıyordu. Kodun yalnızca \"var/okunuyor\" olması yeterli değildi; baskı kalitesinin uluslararası standartlara uygun ve her koşulda güvenilir okunabilir olması gerekiyordu. Kalitenin ölçülüp derecelendirileceği ve raporlanacağı bir yapı gerekti."
         ],
         "solution": [
-          "DM kalite derecelendirme tezgahıyla Datamatrix kodların baskı kalitesi uluslararası standartlara göre kalite derecesi ölçümüne tabi tutuldu. Derecesi yeterli olmayan ürünlerde ölçüm tekrarlandı; belirlenen deneme sayısından (N) sonra da geçmeyen ürünler tamire ayrıldı. Böylece düşük kaliteli kodlar kaynağında önlendi."
+          "DM kalite derecelendirme tezgahıyla DataMatrix kodların baskı kalitesi uluslararası standartlara göre kalite derecesi ölçümüne tabi tutuldu. Derecesi yeterli olmayan ürünlerde ölçüm tekrarlandı; belirlenen deneme sayısından (N) sonra da geçmeyen ürünler tamire ayrıldı. Böylece düşük kaliteli kodlar kaynağında önlendi."
         ],
         "details": [
           {
@@ -13856,7 +13856,7 @@
         ],
         "techNote": "Servo ölçüm pozisyonunu ayarlar, kamera kod kalitesini derecelendirir, SCADA sonuçları değerlendirip raporlar.",
         "integrations": [
-          "Sistem Oracle ile entegre çalışır; DM kalite derecesi ölçüm sonuçları ve kalite raporları Oracle ile paylaşılarak süreç merkezi izlenir."
+          "Sistem Oracle ile entegre çalışır; DM kalite derecesi ölçüm sonuçları ve kalite raporları Oracle ile paylaşılarak süreç merkezi olarak izlenir."
         ],
         "results": [
           "DM kod baskı kalitesi uluslararası standartlara göre ölçülür oldu",
@@ -13867,7 +13867,7 @@
         "faq": [
           {
             "q": "Sistem mevcut ERP'ye bağlanır mı?",
-            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; DM kalite derecesi ölçüm sonuçları ve kalite raporları Oracle ile paylaşılarak süreç merkezi izlenir."
+            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; DM kalite derecesi ölçüm sonuçları ve kalite raporları Oracle ile paylaşılarak süreç merkezi olarak izlenir."
           },
           {
             "q": "Derecesi yeterli olmayan ürüne ne oluyor?",
@@ -13875,7 +13875,7 @@
           },
           {
             "q": "Kod kalitesi neye göre ölçülüyor?",
-            "a": "Datamatrix kodların baskı kalitesi uluslararası standartlara göre kalite derecesi ölçümüne tabi tutulur; kodun yalnızca okunuyor olması yeterli sayılmaz."
+            "a": "DataMatrix kodların baskı kalitesi uluslararası standartlara göre kalite derecesi ölçümüne tabi tutulur; kodun yalnızca okunuyor olması yeterli sayılmaz."
           },
           {
             "q": "Ölçüm sonuçları raporlanıyor mu?",
@@ -13889,8 +13889,8 @@
       },
       "en": {
         "title": "DataMatrix Quality Grading Station",
-        "heroSubtitle": "The print quality of the Datamatrix codes is graded according to international standards; low-quality codes are detected at the source.",
-        "summary": "At an automotive supplier's plant, a DM grading station was set up that measures the print quality of the Datamatrix codes on the products. The aim was to prevent, at the source, the problem of codes being unreadable at the end user.",
+        "heroSubtitle": "The print quality of the DataMatrix codes is graded according to international standards; low-quality codes are detected at the source.",
+        "summary": "At an automotive supplier's plant, a DM grading station was set up that measures the print quality of the DataMatrix codes on the products. The aim was to prevent, at the source, the problem of codes being unreadable at the end user.",
         "info": [
           {
             "label": "Project year",
@@ -13957,7 +13957,7 @@
           "The DM codes on products leaving the plant could not be read at the end user. It was not enough for the code to merely \"exist/be readable\"; the print quality had to comply with international standards and be reliably readable under all conditions. A structure was needed where quality would be measured, graded, and reported."
         ],
         "solution": [
-          "With the DM grading station, the print quality of the Datamatrix codes was subjected to grade measurement according to international standards. For products that failed the grade the measurement was repeated; products that still failed after the set number of attempts (N) were sent to repair. Thus low-quality codes were prevented at the source."
+          "With the DM grading station, the print quality of the DataMatrix codes was subjected to grade measurement according to international standards. For products that failed the grade the measurement was repeated; products that still failed after the set number of attempts (N) were sent to repair. Thus low-quality codes were prevented at the source."
         ],
         "details": [
           {
@@ -13996,7 +13996,7 @@
           },
           {
             "q": "What is the code quality measured against?",
-            "a": "The print quality of the Datamatrix codes is subjected to grade measurement according to international standards; it is not considered enough for the code to merely be readable."
+            "a": "The print quality of the DataMatrix codes is subjected to grade measurement according to international standards; it is not considered enough for the code to merely be readable."
           },
           {
             "q": "Are the measurement results reported?",
@@ -14010,8 +14010,8 @@
       },
       "ro": {
         "title": "Stație de gradare a calității DataMatrix",
-        "heroSubtitle": "Calitatea de imprimare a codurilor Datamatrix este gradată conform standardelor internaționale; codurile de calitate scăzută sunt detectate la sursă.",
-        "summary": "La fabrica unui furnizor din industria auto s-a instalat o stație de gradare DM care măsoară calitatea de imprimare a codurilor Datamatrix de pe produse. Scopul era prevenirea, la sursă, a problemei codurilor necitibile la utilizatorul final.",
+        "heroSubtitle": "Calitatea de imprimare a codurilor DataMatrix este gradată conform standardelor internaționale; codurile de calitate scăzută sunt detectate la sursă.",
+        "summary": "La fabrica unui furnizor din industria auto s-a instalat o stație de gradare DM care măsoară calitatea de imprimare a codurilor DataMatrix de pe produse. Scopul era prevenirea, la sursă, a problemei codurilor necitibile la utilizatorul final.",
         "info": [
           {
             "label": "Anul proiectului",
@@ -14052,7 +14052,7 @@
               "branch": [
                 {
                   "label": "Respins",
-                  "title": "Re-măsoară",
+                  "title": "Remăsoară",
                   "sub": "≤ N încercări",
                   "variant": "alt"
                 },
@@ -14078,7 +14078,7 @@
           "Codurile DM de pe produsele care ieșeau din fabrică nu puteau fi citite la utilizatorul final. Nu era suficient ca un cod doar să \"existe/fie citibil\"; calitatea de imprimare trebuia să fie conformă standardelor internaționale și citibilă fiabil în orice condiții. Era nevoie de o structură în care calitatea să fie măsurată, gradată și raportată."
         ],
         "solution": [
-          "Cu stația de gradare DM, calitatea de imprimare a codurilor Datamatrix a fost supusă măsurării gradului conform standardelor internaționale. Pentru produsele care nu treceau gradul, măsurarea a fost repetată; produsele care tot nu treceau după numărul stabilit de încercări (N) au fost trimise la reparație. Astfel, codurile de calitate scăzută au fost prevenite la sursă."
+          "Cu stația de gradare DM, calitatea de imprimare a codurilor DataMatrix a fost supusă măsurării gradului conform standardelor internaționale. Pentru produsele care nu treceau gradul, măsurarea a fost repetată; produsele care tot nu treceau după numărul stabilit de încercări (N) au fost trimise la reparație. Astfel, codurile de calitate scăzută au fost prevenite la sursă."
         ],
         "details": [
           {
@@ -14117,7 +14117,7 @@
           },
           {
             "q": "În raport cu ce se măsoară calitatea codului?",
-            "a": "Calitatea de imprimare a codurilor Datamatrix este supusă măsurării gradului conform standardelor internaționale; nu este considerat suficient ca un cod doar să fie citibil."
+            "a": "Calitatea de imprimare a codurilor DataMatrix este supusă măsurării gradului conform standardelor internaționale; nu este considerat suficient ca un cod doar să fie citibil."
           },
           {
             "q": "Rezultatele măsurării sunt raportate?",
@@ -14196,7 +14196,7 @@
           "Elektronik kartların hangi operasyondan geçtiğinin ve her operasyondaki kalite sonucunun tekil kart bazında izlenmesi gerekiyordu; üretim ilerleyişinin ve kalite durumunun izlenememesi süreç takibi ve kalite kontrolünü zorlaştırıyordu. Ayrıca süreç sonunda doğru müşteri etiketinin basıldığı güvence altına alınmalıydı."
         ],
         "solution": [
-          "Kartlar girişten itibaren tekil tanımlanıp operasyon operasyon izlendi. Her operasyonda durum kaydedildi; kalite istasyonlarında kamera sistemleriyle OK–NOK sonuçları karta ilişkilendirildi. Süreç sonunda izlenebilirlik kayıtlarına uygun müşteri etiketi basıldı."
+          "Kartlar girişten itibaren tekil tanımlanıp operasyon operasyon izlendi. Her operasyonda durum kaydedildi; kalite istasyonlarında kamera sistemleriyle OK–NOK sonuçları kartla ilişkilendirildi. Süreç sonunda izlenebilirlik kayıtlarına uygun müşteri etiketi basıldı."
         ],
         "details": [
           {
@@ -14205,7 +14205,7 @@
           },
           {
             "title": "Uygunsuz Kartın İlerlemesi Nasıl Engellendi",
-            "text": "Kod okuyucular kartı girişte tekil olarak tanımlar ve kart operasyon operasyon izlenir; her operasyonda durum kaydedilir. Kalite istasyonlarında kamera sistemleri OK–NOK sonucu verir ve bu sonuç karta ilişkilendirilir. Sonuç NOK ise kart engellenir; OK ise süreç sonunda izlenebilirlik kayıtlarına uygun müşteri etiketi basılır."
+            "text": "Kod okuyucular kartı girişte tekil olarak tanımlar ve kart operasyon operasyon izlenir; her operasyonda durum kaydedilir. Kalite istasyonlarında kamera sistemleri OK–NOK sonucu verir ve bu sonuç kartla ilişkilendirilir. Sonuç NOK ise kart engellenir; OK ise süreç sonunda izlenebilirlik kayıtlarına uygun müşteri etiketi basılır."
           }
         ],
         "tech": [
@@ -14216,18 +14216,18 @@
         ],
         "techNote": "Kod okuyucular kartı tanır, kameralar OK–NOK verir; SCADA operasyon izleme, kalite ilişkilendirme ve etiket basımını yönetir.",
         "integrations": [
-          "Sistem Oracle ile entegre çalışır; operasyon izlenebilirlik, kalite (OK–NOK) ve etiketleme verileri Oracle ile paylaşılarak süreç merkezi izlenir."
+          "Sistem Oracle ile entegre çalışır; operasyon izlenebilirlik, kalite (OK–NOK) ve etiketleme verileri Oracle ile paylaşılarak süreç merkezi olarak izlenir."
         ],
         "results": [
           "Her kart için montaj başından tekil ve operasyon bazlı izlenebilirlik sağlandı",
-          "Kamera OK–NOK sonuçları karta ilişkilendirilerek kalite kontrol izlenebilir oldu",
+          "Kamera OK–NOK sonuçları kartla ilişkilendirilerek kalite kontrol izlenebilir oldu",
           "Uygun olmayan kartların sürece devam etmesi engellendi",
           "Süreç sonunda doğru müşteri etiketinin basılması sevkiyat doğruluğunu güvence altına aldı"
         ],
         "faq": [
           {
             "q": "Sistem mevcut ERP'ye bağlanır mı?",
-            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; operasyon izlenebilirlik, kalite (OK–NOK) ve etiketleme verileri Oracle ile paylaşılarak süreç merkezi izlenir."
+            "a": "Evet. Bu projede sistem Oracle ile entegre çalışır; operasyon izlenebilirlik, kalite (OK–NOK) ve etiketleme verileri Oracle ile paylaşılarak süreç merkezi olarak izlenir."
           },
           {
             "q": "İzlenebilirlik hangi seviyede sağlanıyor?",
@@ -14243,7 +14243,7 @@
           },
           {
             "q": "Her kart için ne kaydediliyor?",
-            "a": "Her operasyonda kartın durumu kaydedilir; kalite istasyonlarındaki kamera OK–NOK sonuçları da karta ilişkilendirilir."
+            "a": "Her operasyonda kartın durumu kaydedilir; kalite istasyonlarındaki kamera OK–NOK sonuçları da kartla ilişkilendirilir."
           }
         ]
       },
@@ -14596,7 +14596,7 @@
       },
       "en": {
         "title": "Laser Marking Machine and Traceability Integration",
-        "heroSubtitle": "Unique per product laser marking and camera verification achieved end-to-end traceability; approval data was transferred to Oracle.",
+        "heroSubtitle": "Unique laser marking of each product and camera verification achieved end-to-end traceability; approval data was transferred to Oracle.",
         "summary": "Carried out at a plant producing for the automotive sector, the project ensures the unique marking of every product produced and its traceability.",
         "info": [
           {
@@ -14716,7 +14716,7 @@
       },
       "ro": {
         "title": "Mașină de marcare laser și integrare a trasabilității",
-        "heroSubtitle": "Unic per produs marcarea laser și verificarea prin cameră au asigurat trasabilitate cap la cap; datele de aprobare au fost transferate în Oracle.",
+        "heroSubtitle": "Marcarea laser unică a fiecărui produs și verificarea prin cameră au asigurat trasabilitate cap la cap; datele de aprobare au fost transferate în Oracle.",
         "summary": "Realizat într-o fabrică ce produce pentru sectorul automotive, proiectul asigură marcarea unică a fiecărui produs fabricat și trasabilitatea acestuia.",
         "info": [
           {
@@ -14873,7 +14873,7 @@
             },
             {
               "title": "Fırın Giriş Kontrolü",
-              "sub": "Süre / kaplama OK-NOK",
+              "sub": "Süre / kaplama OK / NOK",
               "variant": "main",
               "branch": {
                 "label": "NOK",
@@ -14891,7 +14891,7 @@
               "sub": "Raporlama"
             }
           ],
-          "band": "OnSuite Trace — giriş koşulu OK/NOK yönlendirmesi ve sepet/batch bazında izlenebilirlik",
+          "band": "OnSuite Trace — giriş koşulu OK / NOK yönlendirmesi ve sepet/batch bazında izlenebilirlik",
           "caption": "Sepetleme ile yeni batch ilişkilendirilir; süre ve kaplama koşulu OK ise ürün fırın prosesine devam eder, NOK ise tamire yönlendirilir."
         },
         "need": [
@@ -14980,7 +14980,7 @@
             },
             {
               "title": "Furnace Entry Check",
-              "sub": "Time / coating OK-NOK",
+              "sub": "Time / coating OK / NOK",
               "variant": "main",
               "branch": {
                 "label": "NOK",
@@ -14998,7 +14998,7 @@
               "sub": "Reporting"
             }
           ],
-          "band": "OnSuite Trace — OK/NOK entry routing and traceability per basket and batch",
+          "band": "OnSuite Trace — OK / NOK entry routing and traceability per basket and batch",
           "caption": "Basketing links a new batch; if the time and coating condition is OK the part continues into the furnace process, if NOK it is routed to rework."
         },
         "need": [
@@ -15058,7 +15058,7 @@
         ]
       },
       "ro": {
-        "title": "Trasabilitate Proces Cuptor",
+        "title": "Trasabilitate proces cuptor",
         "heroSubtitle": "Procesul de cuptor după acoperire este urmărit la nivel de coș și lot.",
         "summary": "La fabrica unui furnizor din industria auto, procesul de cuptor după acoperire a devenit trasabil; piesele sunt urmărite individual, pe rastel-coș și pe lot.",
         "info": [
@@ -15087,7 +15087,7 @@
             },
             {
               "title": "Control Intrare Cuptor",
-              "sub": "Timp / acoperire OK-NOK",
+              "sub": "Timp / acoperire OK / NOK",
               "variant": "main",
               "branch": {
                 "label": "NOK",
@@ -15105,7 +15105,7 @@
               "sub": "Raportare"
             }
           ],
-          "band": "OnSuite Trace — direcționare OK/NOK la intrare și trasabilitate pe coș și lot",
+          "band": "OnSuite Trace — direcționare OK / NOK la intrare și trasabilitate pe coș și lot",
           "caption": "Formarea coșului asociază un lot nou; dacă timpul și acoperirea sunt OK piesa continuă în cuptor, dacă este NOK merge la remediere."
         },
         "need": [
@@ -15128,7 +15128,7 @@
           "PLC",
           "OPC-UA",
           "C# SCADA",
-          "Cititoare cod bare",
+          "Cititoare cod de bare",
           "OnSuite Trace"
         ],
         "techNote": "Cititoarele preiau datele coșului/piesei; parametrii sunt citiți din PLC, iar SCADA în C# asigură raportarea.",
@@ -15240,7 +15240,7 @@
         ],
         "techNote": "Barkod okuyucular ürünleri istasyon bazında tanır; SCADA istasyon verilerini toplayıp ürünle ilişkilendirir ve kaydeder.",
         "integrations": [
-          "Sistem müşterinin mevcut sistemleriyle entegre çalışır; istasyon bazlı izlenebilirlik ve üretim verileri bu sistemlerle paylaşılarak süreç merkezi izlenir."
+          "Sistem müşterinin mevcut sistemleriyle entegre çalışır; istasyon bazlı izlenebilirlik ve üretim verileri bu sistemlerle paylaşılarak süreç merkezi olarak izlenir."
         ],
         "results": [
           "Ürünler montaj hattında istasyon bazında izlenerek tam izlenebilirlik sağlandı",
@@ -15562,7 +15562,7 @@
         "results": [
           "Depo malzeme hazırlama otomatikleşti, manuel sipariş ortadan kalktı",
           "Çekme (pull) tabanlı dijital kanban yapısı kuruldu",
-          "Malzeme akışı üretim temposuna uyumlu hale geldi",
+          "Malzeme akışı üretim temposuna uyumlu hâle geldi",
           "Hazırlamada hız ve doğruluk arttı; kayıtlar SAP'ye iletildi"
         ],
         "faq": [
@@ -15859,7 +15859,7 @@
               "branch": {
                 "label": "Hayır",
                 "title": "OCR ile Oku",
-                "sub": "Optik karakter",
+                "sub": "Optik karakter tanıma",
                 "variant": "alt"
               },
               "nextLabel": "Evet"
@@ -15874,13 +15874,13 @@
               "sub": "Entegrasyon"
             }
           ],
-          "caption": "SAP iş emri seçilir, kamera pozisyona gider; fıçı ID önce kod okumayla, okunamazsa OCR ile okunur, paletle eşleştirilip etiket basılır."
+          "caption": "SAP iş emri seçilir, kamera pozisyona gider; fıçı ID'si önce kod okumayla, okunamazsa OCR ile okunur, paletle eşleştirilip etiket basılır."
         },
         "need": [
           "Her fıçının eşsiz ID'sinin güvenilir okunması ve doğru paletle eşleştirilmesi gerekiyordu. Fıçı ID'leri her zaman standart kod okumayla okunamıyordu; okunamayan durumlarda sürecin durmaması ve eşleşmenin hatasız yapılabilmesi için alternatif okuma yöntemi gerekti."
         ],
         "solution": [
-          "C# uygulamaya SAP'den iş emirleri gelir, operatör seçer; kamera ilgili pozisyona hareket eder. Fıçı ID önce kod okumayla, okunamazsa OCR ile okunur. Okunan eşsiz ID ilgili paletle eşleştirilip palet etiketi basılır."
+          "C# uygulamaya SAP'den iş emirleri gelir, operatör seçer; kamera ilgili pozisyona hareket eder. Fıçı ID'si önce kod okumayla, okunamazsa OCR ile okunur. Okunan eşsiz ID ilgili paletle eşleştirilip palet etiketi basılır."
         ],
         "details": [
           {
@@ -15933,7 +15933,7 @@
       },
       "en": {
         "title": "Keg OCR Traceability",
-        "heroSubtitle": "The keg ID is read first by code reading, and if unreadable by OCR; the unique ID is matched with the pallet and a pallet label is printed.",
+        "heroSubtitle": "The keg ID is read first by code reading and, if unreadable, by OCR; the unique ID is matched with the pallet and a pallet label is printed.",
         "summary": "At a beverage producer's plant, kegs each with a unique ID were read and matched with pallets, and pallet-level traceability was achieved.",
         "info": [
           {
@@ -15969,7 +15969,7 @@
               "branch": {
                 "label": "No",
                 "title": "Read via OCR",
-                "sub": "Optical character",
+                "sub": "Optical character recognition",
                 "variant": "alt"
               },
               "nextLabel": "Yes"
@@ -15984,13 +15984,13 @@
               "sub": "Integration"
             }
           ],
-          "caption": "A SAP work order is selected and the camera moves to position; the keg ID is read first by code reading, and if unreadable by OCR, then matched with the pallet and a label is printed."
+          "caption": "An SAP work order is selected and the camera moves to position; the keg ID is read first by code reading and, if unreadable, by OCR, then matched with the pallet and a label is printed."
         },
         "need": [
           "Each keg's unique ID had to be read reliably and matched with the correct pallet. Keg IDs could not always be read by standard code reading; an alternative reading method was needed so the process would not stop in unreadable cases and matching could be done without error."
         ],
         "solution": [
-          "Work orders come to the C# application from SAP and the operator selects one; the camera moves to the relevant position. The keg ID is read first by code reading, and if unreadable by OCR. The read unique ID is matched with the relevant pallet and a pallet label is printed."
+          "Work orders come to the C# application from SAP and the operator selects one; the camera moves to the relevant position. The keg ID is read first by code reading and, if unreadable, by OCR. The read unique ID is matched with the relevant pallet and a pallet label is printed."
         ],
         "details": [
           {
@@ -16079,7 +16079,7 @@
               "branch": {
                 "label": "Nu",
                 "title": "Citește prin OCR",
-                "sub": "Caracter optic",
+                "sub": "Recunoaștere optică a caracterelor",
                 "variant": "alt"
               },
               "nextLabel": "Da"
@@ -16094,13 +16094,13 @@
               "sub": "Integrare"
             }
           ],
-          "caption": "Se selectează o comandă de lucru SAP și camera se deplasează în poziție; ID-ul butoiului este citit mai întâi prin citirea codului, iar dacă nu poate fi citit prin OCR, apoi potrivit cu paletul și se imprimă o etichetă."
+          "caption": "Se selectează o comandă de lucru SAP și camera se deplasează în poziție; ID-ul butoiului este citit mai întâi prin citirea codului, iar dacă nu poate fi citit, prin OCR; apoi este potrivit cu paletul și se imprimă o etichetă."
         },
         "need": [
           "ID-ul unic al fiecărui butoi trebuia citit fiabil și potrivit cu paletul corect. ID-urile butoaielor nu puteau fi întotdeauna citite prin citirea standard a codului; era nevoie de o metodă alternativă de citire, astfel încât procesul să nu se oprească în cazurile necitibile și potrivirea să se poată face fără eroare."
         ],
         "solution": [
-          "Comenzile de lucru ajung la aplicația C# din SAP, iar operatorul selectează una; camera se deplasează în poziția relevantă. ID-ul butoiului este citit mai întâi prin citirea codului, iar dacă nu poate fi citit prin OCR. ID-ul unic citit este potrivit cu paletul relevant și se imprimă o etichetă de palet."
+          "Comenzile de lucru ajung la aplicația C# din SAP, iar operatorul selectează una; camera se deplasează în poziția relevantă. ID-ul butoiului este citit mai întâi prin citirea codului, iar dacă nu poate fi citit, prin OCR. ID-ul unic citit este potrivit cu paletul relevant și se imprimă o etichetă de palet."
         ],
         "details": [
           {
@@ -16274,7 +16274,7 @@
       },
       "en": {
         "title": "Automatic Pallet Labeling and Traceability",
-        "heroSubtitle": "Pallet applicator prints labels automatically on 3 sides; printed according to the work order and verified by reading, with a manual backup engaging on failure.",
+        "heroSubtitle": "The pallet applicator prints labels automatically on 3 sides; labels are printed according to the work order and verified by reading, with a manual backup engaging on failure.",
         "summary": "At a beverage producer's plant, the labeling of pallets leaving the line was automated. The project took labeling out of the operator's discretion and made it automatic, verifiable, and aligned with the work order.",
         "info": [
           {
@@ -16386,7 +16386,7 @@
       },
       "ro": {
         "title": "Etichetare automată a paleților și trasabilitate",
-        "heroSubtitle": "Aplicator palet imprimă etichete automat pe 3 laturi; imprimate conform comenzii de lucru și verificate prin citire, cu un backup manual care intervine în caz de defecțiune.",
+        "heroSubtitle": "Aplicatorul de palet imprimă automat etichete pe 3 laturi; acestea sunt imprimate conform comenzii de lucru și verificate prin citire, cu un backup manual care intervine în caz de defecțiune.",
         "summary": "La fabrica unui producător de băuturi, etichetarea paleților care ies de pe linie a fost automatizată. Proiectul a scos etichetarea din inițiativa operatorului și a făcut-o automată, verificabilă și aliniată cu comanda de lucru.",
         "info": [
           {
@@ -16426,7 +16426,7 @@
               "variant": "main"
             },
             {
-              "title": "Etichetă corect?",
+              "title": "Etichetă corectă?",
               "variant": "decision",
               "branch": {
                 "label": "Nu",
@@ -16747,7 +16747,7 @@
           "steps": [
             {
               "title": "Citire cod de bare",
-              "sub": "Cod bare produs"
+              "sub": "Cod de bare produs"
             },
             {
               "title": "Selecție job",
@@ -16755,7 +16755,7 @@
             },
             {
               "title": "Imprimare etichetă",
-              "sub": "Cod bare client",
+              "sub": "Cod de bare client",
               "variant": "main"
             },
             {
